@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <strong>把 DSH 下拉列表里那堆模型，挨个真打一遍。<br />能用的留下、挂掉的关门、限额的放一马，顺便把倍率、综合分和好坏标签直接写到菜单后面。</strong>
+  <strong>把 DSH 下拉列表里那堆模型，挨个真打一遍。<br />能用的留下、挂掉的关门、限额的放一马，菜单后面直接挂上倍率、综合分和等级。</strong>
 </p>
 
 <p>
@@ -18,7 +18,7 @@
   <a href="#-它能替你省掉什么">能省掉什么</a> ·
   <a href="#-3-步上手">3 步上手</a> ·
   <a href="#-它到底动了哪些文件">动了哪些文件</a> ·
-  <a href="#-评分和备注的口径">评分口径</a> ·
+  <a href="#-分数怎么来">分数怎么来</a> ·
   <a href="#-顺手带的三个脚本">附带脚本</a> ·
   <a href="#-换机怎么改路径">换机改路径</a>
 </p>
@@ -31,13 +31,14 @@
 
 模型一多，菜单就成了盲盒。名字看不出贵不贵、强不强、还能不能连；点下去转半天圈，最后弹一个 502。一个一个手动试太烦，只看榜单又跟本机网关的实际路由对不上。
 
-这东西是我自己天天对着 DSH 那几十个模型折腾出来的，不猜、不查表凑数，直接拿你本机网关的真实模型清单开打。
+这东西是我自己天天对着 DSH 那几十个模型折腾出来的，不猜、不按名字估分，直接拿你本机网关的真实模型清单开打。
 
 | 平时碰到的烦心事 | 它怎么处理 |
 |---|---|
 | 列表里混着 502、TLS 断连、HTML 错误页，点一次卡一次 | 并发实测，持续故障的写进两处 `disabledModels`，只加不删，先备份 |
 | 429 / 4011 / 限流 / 解禁其实过一阵就好了，误关很亏 | 按错误文案分流，这类一律保留，只给菜单挂个 `-限流` / `-解禁` |
-| 倍率、强弱、擅长什么都得另外翻记录 | 74 项内置评分表，倍率 + 综合分 + 优良差 + 主标签写进三处显示 |
+| 倍率、强弱、擅长什么都得另外翻记录 | 真实实体分数归一后写进三处显示，倍率 + 综合分 + 优良差 + 主标签 |
+| 新接入的模型没分数，很多工具干脆按名字蒙一个 | 不蒙。让 AI 当场自己找当下能查到分数的网站，抓真实分数；实在查不到写「综合待评」 |
 | 故障状态变来变去，手动改备注迟早对不上 | 后缀由当次实测生成，模型恢复连通后自动去掉，不留脏尾巴 |
 | 改配置怕把 DSH 改崩 | 每次动文件先留 `.bak-*` 备份，写完跑 `node --check` 和 JSON/YAML 解析 |
 
@@ -45,11 +46,11 @@
 
 ### 1. 一条命令，87 个模型真打一遍
 
-从 `GET /v1/models` 取出当前网关能路由的模型，对每个发一次真实对话请求（`Reply with OK only.`，`max_tokens=16`，`temperature=0`）。12 并发、15 秒超时、最多 3 次，任意一次 HTTP 200 就算连通。不是ping 端口，不是读配置文件，是真让它回一句话。
+从 `GET /v1/models` 取出当前网关能路由的模型，对每个发一次真实对话请求（`Reply with OK only.`，`max_tokens=16`，`temperature=0`）。12 并发、15 秒超时、最多 3 次，任意一次 HTTP 200 就算连通。不是 ping 端口，不是读配置文件，是真让它回一句话。
 
-本机最近一次跑完的数字：目标 87 / 连通 58 / 关闭持续故障 11 / 保留限流 18，全程 1 分钟左右。
+本机最近一次跑完的数字：目标 87 / 连通 57 / 关闭持续故障 11 / 保留限流 19，全程约 1 分钟。
 
-### 2. 把坏门关上，但手别伸向限额的模型
+### 2. 关掉坏门，但手别伸向限额的模型
 
 `502`、`TLS`、连接重置、超时、返回 HTML 这种没救的，写进 `settings-legacy.yaml` 和 `channel-pack/state.json` 两处禁用清单，两边保持一模一样。
 
@@ -67,17 +68,22 @@
 ```text
 模型名 · x倍率 · 综合NN-优/良/差-适合标签
 模型名 · x倍率 · 综合NN-优/良/差-适合标签-限流
+模型名 · 默认 · 综合待评-差-适合办公
 ```
 
-连通的模型末尾干干净净，只有出问题的才追加状态。状态后缀按 `-解禁 > -限流 > -超时 > -连接失败 > -502 > -503 > -错误` 的优先级挑一个，不会出现一串堆叠。重复运行不会把备注一遍遍追加。
+连通的模型末尾干干净净，只有出问题的才追加状态。状态后缀按 `-解禁 > -限流 > -超时 > -连接失败 > -502 > -503 > -错误` 的优先级挑一个，不会堆叠。重复运行不会把备注一遍遍追加。
 
-### 4. 一份能对着排查的报告
+### 4. 分数不靠名字猜，靠当场抓到的真实分数
 
-跑完在 `Downloads\model-audit-auto-report.md` 落一份 Markdown，分六块：连通模型评分（带实测延迟）、异常标记、已关闭清单（含每次尝试的状态码和报错原文）、保留限流清单、新增模型、本次所有备份文件路径。哪条模型为什么被关，翻报告一眼就知道。
+技能里**没有写死任何评测网站、域名或 URL**。每次接入新模型或需要补分，执行技能的 AI 自己搜当下能用的权威榜单，抓真实实体分数，写进 `data/entity-evidence.json`，再由脚本归一加权、按锚点标定到 0–100。
 
-### 5. 新冒出来的模型也不会是空白
+- 权威榜查不到，就换其他能查到该模型真实分数的网站。
+- 全都没查到，就写 `综合待评`，绝不因为名字里带 `flash` 或 `opus` 瞎给分。
+- 证据文件带 `fetchedAt` 和来源 URL，报告里原样列出来，哪来的分一眼能核。
 
-评分表里有 74 项现成数据。遇到没见过的模型名，先按同系和命名规则（`flash`/`mini`/`fast` 偏轻量，`pro`/`max`/`ultra`/`opus` 偏高，`code`/`kimi`/`qwen`/`deepseek` 偏编程）给个近似分，同时在报告的 `## 新增模型` 单列出来，提醒你回头补权威分。技能加载后会自动查榜归一写回表，再复跑一遍。
+### 5. 一份能对着排查的报告
+
+跑完在 `Downloads\model-audit-auto-report.md` 落一份 Markdown：连通模型评分（带实测延迟）、异常标记、已关闭清单（含每次尝试的状态码和报错原文）、保留限流清单、无权威分清单、本次评分证据来源、所有备份文件路径。哪条模型为什么被关、分数从哪个站抓的，翻报告就知道。
 
 ### 6. 不碰你的密钥
 
@@ -92,9 +98,15 @@
 ```text
 C:\Users\Administrator\.dsh\skills\dsh-model-audit\
 ├── SKILL.md
-├── data\model-scores.json
+├── README.md
+├── LICENSE
+├── data\
+│   ├── model-scores.json
+│   ├── entity-evidence.json
+│   └── entity-aliases.json
 └── scripts\
     ├── run-full-audit.cjs
+    ├── fetch-authority-scores.cjs
     ├── disable-models.cjs
     ├── parse-trae-catalog.cjs
     └── probe-models.ps1
@@ -120,9 +132,11 @@ node C:\Users\Administrator\.dsh\skills\dsh-model-audit\scripts\run-full-audit.c
 
 ```text
 [1/6] 目标模型 = 87
-[2/6] 连通 = 58 / 未连通 = 29
-[3/6] 关闭持续故障 = 11，保留限流/解禁 = 18
-[4/6] 三处显示备注已写入，评分键 = 74，异常标记 = 29，模拟新增 = 0
+evidence=99 sources=10 anchors=8 calibration k=0.5423 b=34.6939
+scored = 50 / 74; other-site = 39; no-score = 24
+[2/6] 连通 = 57 / 未连通 = 30
+[3/6] 关闭持续故障 = 11，保留限流/解禁 = 19
+[4/6] 三处显示备注已写入，评分键 = 74，异常标记 = 30，无权威实体分 = 19
 [5/6] 报告 = C:\Users\Administrator\Downloads\model-audit-auto-report.md
 [6/6] DONE — 重启 DSH 后生效；凭据未输出
 ```
@@ -144,38 +158,45 @@ node C:\Users\Administrator\.dsh\skills\dsh-model-audit\scripts\run-full-audit.c
 | `D:\dw\ai2\resources\app\dsh\node_modules\@deepseek-ai\dsh-api-settings-controller\lib\index.js` | 宿主模型目录 | 三张备注表（`buildModelCatalog()` 附近） |
 | `C:\Users\Administrator\.dsh\profiles\desktop\node_modules\dsh-our-free-model\vendor\channel-pack\pack.js` | OUR 设置页 | 三张备注表（`withModelNote()` 附近） |
 
+另外 `data/model-scores.json` 与 `data/authority-scores.json` 会写入当次归一结果，`data/entity-evidence.json` 由执行技能的 AI 在补分时更新。
+
 写完之后脚本会做三件事：`JSON.parse` 校验 state、`YAML.parse` 校验 yaml、对两个 `.js` 跑 `node --check`。任何一步不过就报错退出，不静默留半截文件。
 
 想回退的话，拿报告末尾列出的备份路径直接覆盖回去，再重启 DSH。
 
-## 📊 评分和备注的口径
+## 📊 分数怎么来
 
-综合分 0–100，按几个公开榜加权归一：AA / UnifyBench 40%、LiveBench 2.0 25%、Text Arena 15%、BenchLeader / SWE-bench / Toolathlon / GPQA / 官方评测 20%。表里事先钉了几个锚点防止新模型分数飘：
+1. **采集**：AI 自己搜当下可用的权威评测榜，抓真实实体分数，按下面格式写进 `data/entity-evidence.json`。技能代码里不出现任何网站名或 URL。
 
-| 模型 | 榜面数据 | 归一后 |
-|---|---|---|
-| Opus 5.5 | AA 58 | 86 |
-| GPT-6 Astra | AA 57 | 83 |
-| Gemini 4 Argon | AA 50 | 72 |
-| Kimi K3.1 Pro | 68.7 / AA 46 | 76 |
-| DeepSeek V4.1 Flash 1017 | 70.3 / AA 32 | 72 |
-| Kimi K3 | 65.0 | 76 |
+```json
+{
+  "fetchedAt": "2026-12-24T15:40:00+08:00",
+  "sources": [
+    { "name": "来源名", "url": "当次抓到的实时页面", "max": 100, "weight": 40 }
+  ],
+  "rows": [
+    ["模型裸名小写", "来源名", 原始分]
+  ]
+}
+```
+
+2. **归一**：每条证据按 `原始分 / 当次尺度 × 100` 折算，再按权重加权。
+3. **标定**：用锚点做单调线性标定，落到既定 0–100 尺度。
+
+| 锚点 | 目标分 | 锚点 | 目标分 |
+|---|---:|---|---:|
+| claude-opus-5.5 | 86 | kimi-k3 | 76 |
+| gpt-6.3-astra | 83 | glm-5.4 | 66 |
+| gemini-4-argon | 72 | minimax-m4 | 70 |
+| kimi-k3.1-pro | 76 | gemini-helium | 80 |
+| deepseek-v4.1-flash-1214 | 72 | gemini-4-hydrogen | 78 |
 
 - **等级**：优 ≥72，良 60–71，差 <60。
-- **主标签**：`编程` / `推理` / `办公` / `轻量`，只给一个，不搞「全能」这种含糊词。
-- **倍率**：官方目录 → 公开权威资料 → 实在查不到写 `默认`；免费路由写 `免费`。
-- **不用 `model-rank` 的 `intelligence` 100 档位下结论**，那个口径跟这里的加权分不是一回事。
+- **主标签**：`编程` / `推理` / `办公` / `轻量`，只给一个；新模型按综合分和编程类证据推导，不看名字。
+- **倍率**：官方目录 → 公开权威资料 → 查不到写 `默认`；免费路由写 `免费`。
+- `data/entity-aliases.json` 存官方确认的同一模型/路由别名，复用其真实实体分，不算猜分。
 
-`data/model-scores.json` 是纯数据，想改某个模型的分数、倍率或标签，直接编辑 `models.<模型小写名>` 里的 `score` / `grade` / `tag` / `rate` / `note` 再跑一次就行。
-
-凑分数时翻过的几个来源，一并放在这里方便你自己核对：
-
-- [Artificial Analysis Intelligence Index v5](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5)
-- [LiveBench 2.0](https://livebench.ai/)
-- [Text Arena](https://arena.ai/leaderboard/text)
-- [OpenRouter Rankings](https://openrouter.ai/rankings/)
-- [SWE-bench](https://www.swebench.com/)
-- [LLMBoard Toolathlon](https://www.llmboard.ai/benchmarks/toolathlon-verified-771)
+凑分时翻过的公开来源之类，不写死在技能里；每次跑完的报告会把当次实际用到的来源和 URL 列出来。
 
 ## 🧰 顺手带的三个脚本
 
@@ -228,7 +249,8 @@ const OUT_DIR = 'C:/Users/Administrator/Downloads'
 
 - 两处 `disabledModels` 内容一致，没有一边关了一边还开着
 - `node --check` 对 `index.js` 和 `pack.js` 都通过
-- 报告里没有 `综合待评`，倍率栏没有 `—`
+- 报告里没有按名字估的分；查不到真实分数的写 `综合待评`
+- `entity-evidence.json` 的 `fetchedAt` 是当次采集时间，每条来源带 URL
 - 报告和输出里看不到任何 key、token 或凭据文件内容
 - 重启 DSH 后，下拉列表、当前按钮、设置页三处备注都能看到
 

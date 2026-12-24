@@ -1,0 +1,1324 @@
+{
+  "fetchedAt": "2026-12-24T07:38:22.383Z",
+  "evidenceFetchedAt": "2026-12-24T07:38:16.840Z",
+  "sources": [
+    {
+      "name": "AA",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "max": 65,
+      "weight": 40
+    },
+    {
+      "name": "LiveBench2",
+      "url": "https://livebench.ai/",
+      "max": 87.36,
+      "weight": 25
+    },
+    {
+      "name": "SuperCLUE",
+      "url": "https://superclueai.com/generalpage",
+      "max": 100,
+      "weight": 15
+    },
+    {
+      "name": "SuperCLUE-Coding",
+      "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+      "max": 1500,
+      "weight": 15
+    },
+    {
+      "name": "StealthMark",
+      "url": "https://stealthmodels.com/benchmarks/",
+      "max": 100,
+      "weight": 10
+    },
+    {
+      "name": "AIBENCHY",
+      "url": "https://aibenchy.com/",
+      "max": 10,
+      "weight": 10
+    },
+    {
+      "name": "OfficialCard",
+      "url": "https://docs.recursive.com/models/benchmarks",
+      "max": 100,
+      "weight": 20
+    },
+    {
+      "name": "BenchLeaderIndex",
+      "url": "https://www.benchleader.com/",
+      "max": 100,
+      "weight": 20,
+      "fallback": true
+    },
+    {
+      "name": "OpenRouterAA",
+      "url": "https://openrouter.ai/api/v1/models",
+      "max": 65,
+      "weight": 20,
+      "fallback": true
+    },
+    {
+      "name": "LLMStats",
+      "url": "https://llm-stats.com/",
+      "max": 59.9,
+      "weight": 15,
+      "fallback": true
+    }
+  ],
+  "byKey": {
+    "gemini-4-argon": [
+      {
+        "source": "SuperCLUE",
+        "raw": 73.62,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "gpt-6.1-sol": [
+      {
+        "source": "SuperCLUE",
+        "raw": 71.76,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "qwen4-max": [
+      {
+        "source": "SuperCLUE",
+        "raw": 61.61,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "AA",
+        "raw": 39,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 57.36,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 66.4,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 24,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "kimi-k3.1-pro": [
+      {
+        "source": "SuperCLUE",
+        "raw": 61.46,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1210.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "AA",
+        "raw": 43,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 66.28,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 66.6,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 43,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "LLMStats",
+        "raw": 52,
+        "scale": 59.9,
+        "weight": 15,
+        "url": "https://llm-stats.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "hy4std": [
+      {
+        "source": "SuperCLUE",
+        "raw": 61.01,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "deepseek-v4.1-flash-1017": [
+      {
+        "source": "SuperCLUE",
+        "raw": 58.95,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1210.7,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 67.61,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 63.2,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 31,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "doubao-seed-2.1-pro": [
+      {
+        "source": "SuperCLUE",
+        "raw": 42.06,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "minimax-m3.1-flash": [
+      {
+        "source": "SuperCLUE",
+        "raw": 41.35,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 61.22,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 57.9,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "step-5-preview": [
+      {
+        "source": "SuperCLUE",
+        "raw": 41.23,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "minimax-m3": [
+      {
+        "source": "SuperCLUE",
+        "raw": 41.17,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 57.8,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "qwen-3.8-max": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1451.7,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "glm-5.3": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1307.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 61.7,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "mimo-v2.6-pro": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1281.7,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "AA",
+        "raw": 27,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 62.23,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 61.1,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 27,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "glm-5.2": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1249.1,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 61,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "glm-5.3-flash": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1242.4,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "AA",
+        "raw": 26,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 59.42,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 64,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 26,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "qwen3.8-flash": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1241.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 60.1,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "kimi-k2.8-preview": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1178.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "deepseek-v4.1-flash": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1156,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 66.1,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "kimi-k3": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1147.5,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 64.6,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "mimo-v2.6-flash": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1104.6,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 59,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "deepseek-v4-pro": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1101,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 60.7,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "stealth/glyph-cluster": [
+      {
+        "source": "StealthMark",
+        "raw": 18.9,
+        "scale": 100,
+        "weight": 10,
+        "url": "https://stealthmodels.com/benchmarks/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "space-bunny": [
+      {
+        "source": "AIBENCHY",
+        "raw": 7,
+        "scale": 10,
+        "weight": 10,
+        "url": "https://aibenchy.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "upstage/solar-mini-4-5-free": [
+      {
+        "source": "AIBENCHY",
+        "raw": 7.4,
+        "scale": 10,
+        "weight": 10,
+        "url": "https://aibenchy.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "AA",
+        "raw": 24,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 52.5,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 23,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "hy4.1-flash": [
+      {
+        "source": "OfficialCard",
+        "raw": 74.9,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://docs.recursive.com/models/benchmarks",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "recursive/flint-v1.1:free": [
+      {
+        "source": "OfficialCard",
+        "raw": 76.6,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://docs.recursive.com/models/benchmarks",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "~recursive/flint-latest:free": [
+      {
+        "source": "OfficialCard",
+        "raw": 76.6,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://docs.recursive.com/models/benchmarks",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      }
+    ],
+    "gemini-helium": [
+      {
+        "source": "AA",
+        "raw": 55,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 80.92,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 75.3,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 55,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "gemini-4-hydrogen": [
+      {
+        "source": "AA",
+        "raw": 51,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 75.43,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 75.1,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 50,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "kimi-k3.2-flash": [
+      {
+        "source": "AA",
+        "raw": 44,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 64.9,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "minimax-m4": [
+      {
+        "source": "AA",
+        "raw": 43,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 69.89,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 65.1,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 43,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "deepseek-v4.1-flash-1214": [
+      {
+        "source": "AA",
+        "raw": 40,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 70.24,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 64.7,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 38,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "glm-5.4": [
+      {
+        "source": "AA",
+        "raw": 37,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 66.09,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 63,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 37,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "step-5": [
+      {
+        "source": "AA",
+        "raw": 37,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 63.4,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 36,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "qwen3.8-max": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 65,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "hy4.1-flash-paid": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 62.7,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 32,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "deepseek-v4-flash": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 60.8,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "glm-5.3-flashx": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 60.1,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "qwen-3.5": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 60,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "kimi-k2.5": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 59,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "kimi-k2.6": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 57.6,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "glm-5.1": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 57.3,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "minimax-m2.7": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 55.4,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "deepseek-v3.1": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 53.8,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "glm-4.7": [
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 51.2,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true
+      }
+    ],
+    "qmodel_38max": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1451.7,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "qwen-3.8-max"
+      }
+    ],
+    "qmodel_latest": [
+      {
+        "source": "SuperCLUE",
+        "raw": 61.61,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "qwen4-max"
+      },
+      {
+        "source": "AA",
+        "raw": 39,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "qwen4-max"
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 57.36,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "qwen4-max"
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 66.4,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "qwen4-max"
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 24,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "qwen4-max"
+      }
+    ],
+    "qfmodel": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1241.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "qwen3.8-flash"
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 60.1,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "qwen3.8-flash"
+      }
+    ],
+    "dmodel": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1101,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "deepseek-v4-pro"
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 60.7,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "deepseek-v4-pro"
+      }
+    ],
+    "gmodel": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1307.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "glm-5.3"
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 61.7,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "glm-5.3"
+      }
+    ],
+    "gfmodel": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1242.4,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "glm-5.3-flash"
+      },
+      {
+        "source": "AA",
+        "raw": 26,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "glm-5.3-flash"
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 59.42,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "glm-5.3-flash"
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 64,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "glm-5.3-flash"
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 26,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "glm-5.3-flash"
+      }
+    ],
+    "kmodel": [
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1178.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "kimi-k2.8-preview"
+      }
+    ],
+    "kmodel_latest": [
+      {
+        "source": "SuperCLUE",
+        "raw": 61.46,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://superclueai.com/generalpage",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "kimi-k3.1-pro"
+      },
+      {
+        "source": "SuperCLUE-Coding",
+        "raw": 1210.9,
+        "scale": 1500,
+        "weight": 15,
+        "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "kimi-k3.1-pro"
+      },
+      {
+        "source": "AA",
+        "raw": 43,
+        "scale": 65,
+        "weight": 40,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "kimi-k3.1-pro"
+      },
+      {
+        "source": "LiveBench2",
+        "raw": 66.28,
+        "scale": 87.36,
+        "weight": 25,
+        "url": "https://livebench.ai/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": false,
+        "aliasOf": "kimi-k3.1-pro"
+      },
+      {
+        "source": "BenchLeaderIndex",
+        "raw": 66.6,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://www.benchleader.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "kimi-k3.1-pro"
+      },
+      {
+        "source": "OpenRouterAA",
+        "raw": 43,
+        "scale": 65,
+        "weight": 20,
+        "url": "https://openrouter.ai/api/v1/models",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "kimi-k3.1-pro"
+      },
+      {
+        "source": "LLMStats",
+        "raw": 52,
+        "scale": 59.9,
+        "weight": 15,
+        "url": "https://llm-stats.com/",
+        "collectedAt": "2026-12-24T07:38:16.840Z",
+        "fallback": true,
+        "aliasOf": "kimi-k3.1-pro"
+      }
+    ]
+  },
+  "calibration": {
+    "k": 0.5423,
+    "b": 34.6939,
+    "anchors": 8,
+    "evidenceFetchedAt": "2026-12-24T07:38:16.840Z"
+  }
+}

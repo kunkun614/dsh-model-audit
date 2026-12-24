@@ -4,7 +4,8 @@
  * 1) 从本地网关锁定当前可路由模型集合
  * 2) 并发实测连通（3 次，200 即连通）
  * 3) 按失败原因分流：限流/解禁保留，持续故障写入两处 disabledModels
- * 4) 用内置评分表（data/model-scores.json）补全倍率 + 综合NN-等级-适合标签
+ * 4) 按 AI 当场实时采集并写入 data/entity-evidence.json 的实体分数归一评分（脚本内不写死任何网站）；
+ *    权威源查不到则查其他网站，仍无则标「综合待评」，绝不按模型名字猜分
  * 5) 写三处显示（Host catalog 下拉/当前按钮 + OUR 设置页），备份并校验
  * 6) 输出报告，绝不输出凭据
  */
@@ -28,7 +29,6 @@ const RETRIES = 2
 const TIMEOUT_MS = 15000
 
 const key = fs.readFileSync(KEY_FILE, 'utf8').trim()
-const table = JSON.parse(fs.readFileSync(DATA, 'utf8'))
 const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\..+/, '').replace('T', '-')
 const log = (...a) => console.log(...a)
 function request(urlPath, method, bodyObj) {
@@ -100,19 +100,21 @@ function errorTag(r) {
   return '-错误'
 }
 function grade(score) { return score >= 72 ? '优' : score >= 60 ? '良' : '差' }
-function guess(bare) {
-  const s = /flash|turbo|mini|fast|efficient|lite/i.test(bare) ? 62 : /pro|max|ultra|opus|astra/i.test(bare) ? 72 : 66
-  const c = /code|judge|flint|kimi|qwen|glm|deepseek|qoder/i.test(bare) ? '编程'
-    : /omni|vl|vision|image|glyph/i.test(bare) ? '办公'
-    : /flash|turbo|mini|efficient/i.test(bare) ? '轻量' : '推理'
-  return { score: s, grade: grade(s), tag: c, rate: '默认', note: `综合${s}-${grade(s)}-适合${c}`, guessed: true }
-}
-
 async function main() {
   const list = await request('/models', 'GET')
   if (list.status !== 200) throw new Error(`GET /v1/models failed: ${list.status}`)
   const ids = JSON.parse(list.body).data.map((m) => m.id)
   log(`[1/6] 目标模型 = ${ids.length}`)
+
+  // 按当下网关模型集合归一评分：证据由 AI 自行搜索并实时写入 data/entity-evidence.json
+  // 脚本不内置网站、不按模型名猜分；无证据者标「综合待评」
+  const idsFile = path.join(SKILL, 'data', 'current-ids.json')
+  fs.writeFileSync(idsFile, JSON.stringify(ids), 'utf8')
+  const refresh = cp.spawnSync(process.execPath, [path.join(SKILL, 'scripts', 'fetch-authority-scores.cjs'), '--ids-file', idsFile], { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 })
+  try { fs.unlinkSync(idsFile) } catch {}
+  if (refresh.status !== 0) throw new Error(`score normalization failed:\n${refresh.stderr || refresh.stdout}`)
+  log(refresh.stdout.trim())
+  const table = JSON.parse(fs.readFileSync(DATA, 'utf8'))
 
   const results = []
   let cursor = 0
@@ -151,14 +153,15 @@ async function main() {
   }
   log(`[3/6] 关闭持续故障 = ${close.length}，保留限流/解禁 = ${keep.length}`)
 
-  // 合并显示表：已知模型用内置表，新模型按同系/命名规则模拟
+  // 合并显示表：分数只来自权威榜实体分数，倍率来自官方目录/公开资料
   const notes = { ...table.models }
   const rates = {}
   for (const [k, v] of Object.entries(table.models)) rates[k] = v.rate
-  const guessed = []
+  const noEntity = []
   for (const r of results) {
     const k = r.bare.toLowerCase()
-    if (!notes[k]) { notes[k] = guess(r.bare); guessed.push(r.id); rates[k] = '默认' }
+    if (!notes[k]) { notes[k] = { score: null, grade: '差', tag: '办公', rate: '默认', note: '综合待评' }; rates[k] = '默认' }
+    if (notes[k].score === null || notes[k].score === undefined) noEntity.push(r.id)
   }
   const noteMap = Object.fromEntries(Object.entries(notes).map(([k, v]) => [k, v.note]))
   const errorMap = {}
@@ -181,7 +184,7 @@ async function main() {
     const chk = cp.spawnSync(process.execPath, ['--check', f], { encoding: 'utf8' })
     if (chk.status !== 0) throw new Error(`node --check failed: ${f}\n${chk.stderr}`)
   }
-  log(`[4/6] 三处显示备注已写入，评分键 = ${Object.keys(noteMap).length}，异常标记 = ${Object.keys(errorMap).length}，模拟新增 = ${guessed.length}`)
+  log(`[4/6] 三处显示备注已写入，评分键 = ${Object.keys(noteMap).length}，异常标记 = ${Object.keys(errorMap).length}，无权威实体分 = ${noEntity.length}`)
 
   // 报告
   const lines = ['# DSH 模型自动审计报告', '', `- 时间：${new Date().toLocaleString('zh-CN', { hour12: false })}`,
@@ -201,7 +204,12 @@ async function main() {
     lines.push('', '## 保留（限流/解禁）', '', '| 模型 | 尝试 | 状态 | 错误 |', '|---|---|---|---|')
     for (const r of keep) lines.push(`| ${r.id} | ${r.attempts} | ${r.status} | ${r.error.replace(/\|/g, '/')} |`)
   }
-  if (guessed.length) lines.push('', '## 新增模型', '', ...guessed.map((g) => `- ${g}`))
+  if (noEntity.length) lines.push('', '## 无权威分（已查其他网站仍无，标综合待评）', '', ...noEntity.map((g) => `- ${g}`))
+  const ev = JSON.parse(fs.readFileSync(path.join(SKILL, 'data', 'entity-evidence.json'), 'utf8'))
+  lines.push('', '## 本次评分证据来源（由 AI 当场实时发现）', '', `- 证据采集时间：${ev.fetchedAt || '未标注'}`,
+    `- 锚点标定：${JSON.stringify(table.calibration)}`, '', '| 来源 | 尺度 | 权重 | 实时 URL |', '|---|---:|---:|---|')
+  for (const s of (ev.sources || [])) lines.push(`| ${s.name} | ${s.max} | ${s.weight} | ${s.url || ''} |`)
+  lines.push('', `- 证据条数：${(ev.rows || []).length}`)
   lines.push('', '## 备份', '', ...backups.map((b) => `- ${b}`), '', '重启 DSH 后菜单、当前按钮、设置页同时生效。')
   const report = path.join(OUT_DIR, 'model-audit-auto-report.md')
   fs.writeFileSync(report, lines.join('\n'), 'utf8')

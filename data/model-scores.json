@@ -15,522 +15,1837 @@
   "rateFormat": "xN | 免费 | 默认",
   "models": {
     "auto": {
-      "score": 68,
+      "score": null,
       "grade": "良",
       "tag": "编程",
       "rate": "x0.5",
-      "note": "综合68-良-适合编程"
+      "note": "综合待评"
     },
     "balanced-model": {
-      "score": 64,
+      "score": null,
       "grade": "良",
       "tag": "办公",
       "rate": "x0.50",
-      "note": "综合64-良-适合办公"
+      "note": "综合待评"
     },
     "cmodel": {
-      "score": 78,
+      "score": null,
       "grade": "优",
       "tag": "推理",
       "rate": "x4.0",
-      "note": "综合78-优-适合推理"
+      "note": "综合待评"
     },
     "code-review-judge": {
-      "score": 55,
+      "score": null,
       "grade": "差",
       "tag": "编程",
       "rate": "默认",
-      "note": "综合55-差-适合编程"
+      "note": "综合待评"
     },
     "deep-model": {
-      "score": 68,
+      "score": null,
       "grade": "良",
       "tag": "推理",
       "rate": "x1.00",
-      "note": "综合68-良-适合推理"
+      "note": "综合待评"
     },
     "deepseek-v3.1": {
-      "score": 58,
-      "grade": "差",
+      "score": 64,
+      "grade": "良",
       "tag": "办公",
       "rate": "x0.5",
-      "note": "综合58-差-适合办公"
+      "note": "综合64-良-适合办公",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 53.8,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "deepseek-v4-flash": {
       "score": 68,
       "grade": "良",
       "tag": "编程",
       "rate": "x0.1",
-      "note": "综合68-良-适合编程"
+      "note": "综合68-良-适合编程",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 60.8,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "deepseek-v4-flash-0731": {
-      "score": 68,
+      "score": 67,
       "grade": "良",
       "tag": "编程",
       "rate": "x0.1",
-      "note": "综合68-良-适合编程"
+      "note": "综合67-良-适合编程",
+      "entity": [
+        {
+          "source": "BenchLeader",
+          "raw": 60.8,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/models/deepseek-v4-flash#max",
+          "fallback": true
+        }
+      ]
     },
     "deepseek-v4-pro": {
-      "score": 65,
+      "score": 71,
       "grade": "良",
       "tag": "推理",
       "rate": "x0.36",
-      "note": "综合65-良-适合推理"
+      "note": "综合71-良-适合推理",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1101,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 60.7,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "deepseek-v4-pro-0813": {
-      "score": 65,
-      "grade": "良",
+      "score": 80,
+      "grade": "优",
       "tag": "推理",
       "rate": "x0.36",
-      "note": "综合65-良-适合推理"
+      "note": "综合80-优-适合推理",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 56.09,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models"
+        }
+      ]
     },
     "deepseek-v4.1-flash": {
-      "score": 72,
+      "score": 73,
       "grade": "优",
       "tag": "编程",
       "rate": "x0.06",
-      "note": "综合72-优-适合编程"
+      "note": "综合73-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1156,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 66.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "deepseek-v4.1-flash-1017": {
-      "score": 72,
-      "grade": "优",
+      "score": 70,
+      "grade": "良",
       "tag": "编程",
       "rate": "x0.06",
-      "note": "综合72-优-适合编程"
+      "note": "综合70-良-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 58.95,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1210.7,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 67.61,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 63.2,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 31,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "deepseek-v4.1-flash-1214": {
-      "score": 72,
-      "grade": "优",
+      "score": 71,
+      "grade": "良",
       "tag": "编程",
       "rate": "x0.06",
-      "note": "综合72-优-适合编程"
+      "note": "综合71-良-适合编程",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 40,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 70.24,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 64.7,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 38,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "dfmodel": {
-      "score": 68,
+      "score": null,
       "grade": "良",
       "tag": "轻量",
       "rate": "x0.1",
-      "note": "综合68-良-适合轻量"
+      "note": "综合待评"
     },
     "dmodel": {
-      "score": 65,
+      "score": 71,
       "grade": "良",
       "tag": "推理",
       "rate": "x0.5",
-      "note": "综合65-良-适合推理"
+      "note": "综合71-良-适合推理",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1101,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "deepseek-v4-pro"
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 60.7,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "deepseek-v4-pro"
+        }
+      ]
     },
     "doubao-2.0-mini": {
-      "score": 56,
+      "score": null,
       "grade": "差",
       "tag": "轻量",
       "rate": "默认",
-      "note": "综合56-差-适合轻量"
+      "note": "综合待评"
     },
     "doubao-seed-2.0-code": {
-      "score": 59,
+      "score": null,
       "grade": "差",
       "tag": "编程",
       "rate": "x0.39",
-      "note": "综合59-差-适合编程"
+      "note": "综合待评"
     },
     "doubao-seed-2.1-pro": {
-      "score": 64,
-      "grade": "良",
+      "score": 58,
+      "grade": "差",
       "tag": "办公",
       "rate": "x0.8",
-      "note": "综合64-良-适合办公"
+      "note": "综合58-差-适合办公",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 42.06,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
     },
     "doubao-seed-2.1-turbo": {
-      "score": 61,
+      "score": null,
       "grade": "良",
       "tag": "办公",
       "rate": "x0.2",
-      "note": "综合61-良-适合办公"
+      "note": "综合待评"
     },
     "doubao-seed-2.2-turbo": {
-      "score": 62,
+      "score": null,
       "grade": "良",
       "tag": "办公",
       "rate": "x0.11",
-      "note": "综合62-良-适合办公"
+      "note": "综合待评"
     },
     "doubao-seed-code": {
-      "score": 59,
+      "score": null,
       "grade": "差",
       "tag": "编程",
       "rate": "x0.06",
-      "note": "综合59-差-适合编程"
+      "note": "综合待评"
     },
     "efficient": {
-      "score": 62,
+      "score": null,
       "grade": "良",
       "tag": "轻量",
       "rate": "x0.3",
-      "note": "综合62-良-适合轻量"
+      "note": "综合待评"
     },
     "fast-model": {
-      "score": 60,
+      "score": null,
       "grade": "良",
       "tag": "轻量",
       "rate": "x0.15",
-      "note": "综合60-良-适合轻量"
+      "note": "综合待评"
     },
     "gemini-4-hydrogen": {
       "score": 78,
       "grade": "优",
       "tag": "推理",
       "rate": "默认",
-      "note": "综合78-优-适合推理"
+      "note": "综合78-优-适合推理",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 51,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 75.43,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 75.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 50,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "gemini-helium": {
-      "score": 80,
+      "score": 81,
       "grade": "优",
       "tag": "推理",
       "rate": "默认",
-      "note": "综合80-优-适合推理"
+      "note": "综合81-优-适合推理",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 55,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 80.92,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 75.3,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 55,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "gfmodel": {
-      "score": 63,
+      "score": 65,
       "grade": "良",
       "tag": "轻量",
       "rate": "x0.1",
-      "note": "综合63-良-适合轻量"
+      "note": "综合65-良-适合轻量",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1242.4,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "glm-5.3-flash"
+        },
+        {
+          "source": "AA",
+          "raw": 26,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "glm-5.3-flash"
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 59.42,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "glm-5.3-flash"
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 64,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "glm-5.3-flash"
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 26,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "glm-5.3-flash"
+        }
+      ]
     },
     "glm-4.7": {
-      "score": 58,
-      "grade": "差",
+      "score": 62,
+      "grade": "良",
       "tag": "轻量",
       "rate": "x0.38",
-      "note": "综合58-差-适合轻量"
+      "note": "综合62-良-适合轻量",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 51.2,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "glm-5.1": {
-      "score": 62,
+      "score": 66,
       "grade": "良",
       "tag": "办公",
       "rate": "x0.83",
-      "note": "综合62-良-适合办公"
+      "note": "综合66-良-适合办公",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 57.3,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "glm-5.2": {
-      "score": 64,
-      "grade": "良",
+      "score": 73,
+      "grade": "优",
       "tag": "编程",
       "rate": "x0.79",
-      "note": "综合64-良-适合编程"
+      "note": "综合73-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1249.1,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 61,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "glm-5.3": {
-      "score": 66,
-      "grade": "良",
+      "score": 74,
+      "grade": "优",
       "tag": "编程",
       "rate": "x0.78",
-      "note": "综合66-良-适合编程"
+      "note": "综合74-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1307.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 61.7,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "glm-5.3-flash": {
-      "score": 63,
+      "score": 65,
       "grade": "良",
       "tag": "轻量",
       "rate": "x0.08",
-      "note": "综合63-良-适合轻量"
+      "note": "综合65-良-适合轻量",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1242.4,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "AA",
+          "raw": 26,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 59.42,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 64,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 26,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "glm-5.3-flashx": {
-      "score": 64,
+      "score": 67,
       "grade": "良",
       "tag": "编程",
       "rate": "x0.31",
-      "note": "综合64-良-适合编程"
+      "note": "综合67-良-适合编程",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 60.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "glm-5.4": {
-      "score": 66,
+      "score": 69,
       "grade": "良",
       "tag": "编程",
       "rate": "x0.78",
-      "note": "综合66-良-适合编程"
+      "note": "综合69-良-适合编程",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 37,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 66.09,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 63,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 37,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "glm-5v-turbo": {
-      "score": 60,
+      "score": 67,
       "grade": "良",
       "tag": "办公",
       "rate": "x0.51",
-      "note": "综合60-良-适合办公"
+      "note": "综合67-良-适合办公",
+      "entity": [
+        {
+          "source": "BenchLeader",
+          "raw": 60.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/models/glm-5#thinking",
+          "fallback": true
+        }
+      ]
     },
     "gmodel": {
-      "score": 66,
-      "grade": "良",
+      "score": 74,
+      "grade": "优",
       "tag": "编程",
       "rate": "x0.8",
-      "note": "综合66-良-适合编程"
+      "note": "综合74-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1307.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "glm-5.3"
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 61.7,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "glm-5.3"
+        }
+      ]
     },
     "hy4.1-flash": {
-      "score": 62,
-      "grade": "良",
+      "score": 75,
+      "grade": "优",
       "tag": "办公",
       "rate": "免费",
-      "note": "综合62-良-适合办公"
+      "note": "综合75-优-适合办公",
+      "entity": [
+        {
+          "source": "OfficialCard",
+          "raw": 74.9,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://docs.recursive.com/models/benchmarks",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
     },
     "hy4.1-flash-paid": {
-      "score": 62,
+      "score": 65,
       "grade": "良",
       "tag": "办公",
       "rate": "免费",
-      "note": "综合62-良-适合办公"
+      "note": "综合65-良-适合办公",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 62.7,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 32,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "hy4std": {
-      "score": 66,
+      "score": 68,
       "grade": "良",
       "tag": "办公",
       "rate": "x0.29",
-      "note": "综合66-良-适合办公"
+      "note": "综合68-良-适合办公",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 61.01,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
     },
     "kimi-k2.5": {
-      "score": 58,
-      "grade": "差",
+      "score": 67,
+      "grade": "良",
       "tag": "编程",
       "rate": "x0.48",
-      "note": "综合58-差-适合编程"
+      "note": "综合67-良-适合编程",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 59,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "kimi-k2.6": {
-      "score": 58,
-      "grade": "差",
+      "score": 66,
+      "grade": "良",
       "tag": "编程",
       "rate": "x0.75",
-      "note": "综合58-差-适合编程"
+      "note": "综合66-良-适合编程",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 57.6,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "kimi-k2.8-preview": {
-      "score": 74,
+      "score": 77,
       "grade": "优",
       "tag": "编程",
       "rate": "x0.77",
-      "note": "综合74-优-适合编程"
+      "note": "综合77-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1178.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
     },
     "kimi-k3": {
-      "score": 76,
+      "score": 72,
       "grade": "优",
       "tag": "编程",
       "rate": "x1.83",
-      "note": "综合76-优-适合编程"
+      "note": "综合72-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1147.5,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 64.6,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "kimi-k3-1": {
-      "score": 76,
-      "grade": "优",
-      "tag": "推理",
-      "rate": "x1.62",
-      "note": "综合76-优-适合推理"
-    },
-    "kimi-k3.1-pro": {
-      "score": 76,
-      "grade": "优",
-      "tag": "推理",
-      "rate": "x1.2",
-      "note": "综合76-优-适合推理"
-    },
-    "kimi-k3.2-flash": {
-      "score": 74,
-      "grade": "优",
-      "tag": "编程",
-      "rate": "x0.10",
-      "note": "综合74-优-适合编程"
-    },
-    "kmodel": {
-      "score": 74,
-      "grade": "优",
-      "tag": "编程",
-      "rate": "x0.8",
-      "note": "综合74-优-适合编程"
-    },
-    "kmodel_latest": {
-      "score": 76,
-      "grade": "优",
-      "tag": "编程",
-      "rate": "x1.4",
-      "note": "综合76-优-适合编程"
-    },
-    "mimo-v2.6-flash": {
-      "score": 60,
-      "grade": "良",
-      "tag": "办公",
-      "rate": "x0.06",
-      "note": "综合60-良-适合办公"
-    },
-    "mimo-v2.6-pro": {
-      "score": 62,
-      "grade": "良",
-      "tag": "办公",
-      "rate": "x0.15",
-      "note": "综合62-良-适合办公"
-    },
-    "minimax-m2.7": {
-      "score": 57,
-      "grade": "差",
-      "tag": "办公",
-      "rate": "x0.27",
-      "note": "综合57-差-适合办公"
-    },
-    "minimax-m3": {
-      "score": 60,
-      "grade": "良",
-      "tag": "轻量",
-      "rate": "x0.26",
-      "note": "综合60-良-适合轻量"
-    },
-    "minimax-m3.1-flash": {
-      "score": 61,
-      "grade": "良",
-      "tag": "轻量",
-      "rate": "x0.09",
-      "note": "综合61-良-适合轻量"
-    },
-    "minimax-m4": {
-      "score": 70,
-      "grade": "良",
-      "tag": "推理",
-      "rate": "x0.37",
-      "note": "综合70-良-适合推理"
-    },
-    "minimax-m4-highspeed": {
-      "score": 70,
-      "grade": "良",
-      "tag": "推理",
-      "rate": "x0.75",
-      "note": "综合70-良-适合推理"
-    },
-    "mmodel": {
-      "score": 60,
-      "grade": "良",
-      "tag": "轻量",
-      "rate": "x0.2",
-      "note": "综合60-良-适合轻量"
-    },
-    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-      "score": 40,
-      "grade": "差",
-      "tag": "轻量",
-      "rate": "免费",
-      "note": "综合40-差-适合轻量"
-    },
-    "performance": {
-      "score": 69,
-      "grade": "良",
-      "tag": "编程",
-      "rate": "x1.1",
-      "note": "综合69-良-适合编程"
-    },
-    "qfmodel": {
-      "score": 65,
-      "grade": "良",
-      "tag": "轻量",
-      "rate": "免费",
-      "note": "综合65-良-适合轻量"
-    },
-    "qmodel": {
-      "score": 62,
-      "grade": "良",
-      "tag": "办公",
-      "rate": "x0.1",
-      "note": "综合62-良-适合办公"
-    },
-    "qmodel_38max": {
-      "score": 69,
-      "grade": "良",
-      "tag": "编程",
-      "rate": "x0.5",
-      "note": "综合69-良-适合编程"
-    },
-    "qmodel_latest": {
-      "score": 69,
-      "grade": "良",
-      "tag": "编程",
-      "rate": "x0.5",
-      "note": "综合69-良-适合编程"
-    },
-    "qwen-3.5": {
-      "score": 58,
-      "grade": "差",
-      "tag": "办公",
-      "rate": "x0.26",
-      "note": "综合58-差-适合办公"
-    },
-    "qwen3.8-flash": {
-      "score": 65,
-      "grade": "良",
-      "tag": "轻量",
-      "rate": "x0.08",
-      "note": "综合65-良-适合轻量"
-    },
-    "qwen3.8-max": {
-      "score": 69,
-      "grade": "良",
-      "tag": "编程",
-      "rate": "x1.5",
-      "note": "综合69-良-适合编程"
-    },
-    "qwen4-max": {
-      "score": 69,
-      "grade": "良",
-      "tag": "推理",
-      "rate": "x0.53",
-      "note": "综合69-良-适合推理"
-    },
-    "recursive/flint-v1.1:free": {
-      "score": 64,
-      "grade": "良",
-      "tag": "编程",
-      "rate": "免费",
-      "note": "综合64-良-适合编程"
-    },
-    "smodel": {
-      "score": 80,
-      "grade": "优",
-      "tag": "推理",
-      "rate": "x8.0",
-      "note": "综合80-优-适合推理"
-    },
-    "space-bunny": {
-      "score": 61,
-      "grade": "良",
-      "tag": "办公",
-      "rate": "x0.08",
-      "note": "综合61-良-适合办公"
-    },
-    "stealth/glyph-cluster": {
-      "score": 38,
-      "grade": "差",
-      "tag": "办公",
-      "rate": "免费",
-      "note": "综合38-差-适合办公"
-    },
-    "step-5": {
-      "score": 60,
-      "grade": "良",
-      "tag": "推理",
-      "rate": "x0.33",
-      "note": "综合60-良-适合推理"
-    },
-    "step-5-preview": {
-      "score": 60,
-      "grade": "良",
-      "tag": "推理",
-      "rate": "x0.61",
-      "note": "综合60-良-适合推理"
-    },
-    "ultimate": {
       "score": 72,
       "grade": "优",
       "tag": "推理",
-      "rate": "x2.0",
-      "note": "综合72-优-适合推理"
+      "rate": "x1.62",
+      "note": "综合72-优-适合推理",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models"
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 66.28,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/data/20261216/table.csv"
+        }
+      ]
     },
-    "upstage/solar-mini-4-5-free": {
-      "score": 56,
+    "kimi-k3.1-pro": {
+      "score": 73,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x1.2",
+      "note": "综合73-优-适合推理",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 61.46,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1210.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "AA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 66.28,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 66.6,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "LLMStats",
+          "raw": 52,
+          "scale": 59.9,
+          "weight": 15,
+          "url": "https://llm-stats.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "kimi-k3.2-flash": {
+      "score": 71,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.10",
+      "note": "综合71-良-适合编程",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 44,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 64.9,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "kmodel": {
+      "score": 77,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.8",
+      "note": "综合77-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1178.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "kimi-k2.8-preview"
+        }
+      ]
+    },
+    "kmodel_latest": {
+      "score": 73,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x1.4",
+      "note": "综合73-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 61.46,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "kimi-k3.1-pro"
+        },
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1210.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "kimi-k3.1-pro"
+        },
+        {
+          "source": "AA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "kimi-k3.1-pro"
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 66.28,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "kimi-k3.1-pro"
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 66.6,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "kimi-k3.1-pro"
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "kimi-k3.1-pro"
+        },
+        {
+          "source": "LLMStats",
+          "raw": 52,
+          "scale": 59.9,
+          "weight": 15,
+          "url": "https://llm-stats.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "kimi-k3.1-pro"
+        }
+      ]
+    },
+    "mimo-v2.6-flash": {
+      "score": 70,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.06",
+      "note": "综合70-良-适合办公",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1104.6,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 59,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "mimo-v2.6-pro": {
+      "score": 65,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.15",
+      "note": "综合65-良-适合办公",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1281.7,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "AA",
+          "raw": 27,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 62.23,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 61.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 27,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "minimax-m2.7": {
+      "score": 65,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.27",
+      "note": "综合65-良-适合办公",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 55.4,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "minimax-m3": {
+      "score": 62,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.26",
+      "note": "综合62-良-适合轻量",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 41.17,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 57.8,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "minimax-m3.1-flash": {
+      "score": 67,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.09",
+      "note": "综合67-良-适合轻量",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 41.35,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 61.22,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 57.9,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "minimax-m4": {
+      "score": 72,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x0.37",
+      "note": "综合72-优-适合推理",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 69.89,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 65.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "minimax-m4-highspeed": {
+      "score": 73,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x0.75",
+      "note": "综合73-优-适合推理",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 43,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models"
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 69.89,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/data/20261216/table.csv"
+        }
+      ]
+    },
+    "mmodel": {
+      "score": null,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.2",
+      "note": "综合待评"
+    },
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+      "score": null,
+      "grade": "差",
+      "tag": "轻量",
+      "rate": "免费",
+      "note": "综合待评"
+    },
+    "performance": {
+      "score": null,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x1.1",
+      "note": "综合待评"
+    },
+    "qfmodel": {
+      "score": 73,
+      "grade": "优",
+      "tag": "轻量",
+      "rate": "免费",
+      "note": "综合73-优-适合轻量",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1241.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "qwen3.8-flash"
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 60.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "qwen3.8-flash"
+        }
+      ]
+    },
+    "qmodel": {
+      "score": null,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.1",
+      "note": "综合待评"
+    },
+    "qmodel_38max": {
+      "score": 87,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.5",
+      "note": "综合87-优-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1451.7,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "qwen-3.8-max"
+        }
+      ]
+    },
+    "qmodel_latest": {
+      "score": 66,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.5",
+      "note": "综合66-良-适合编程",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 61.61,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "qwen4-max"
+        },
+        {
+          "source": "AA",
+          "raw": 39,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "qwen4-max"
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 57.36,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false,
+          "aliasOf": "qwen4-max"
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 66.4,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "qwen4-max"
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 24,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true,
+          "aliasOf": "qwen4-max"
+        }
+      ]
+    },
+    "qwen-3.5": {
+      "score": 67,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.26",
+      "note": "综合67-良-适合办公",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 60,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "qwen3.8-flash": {
+      "score": 73,
+      "grade": "优",
+      "tag": "轻量",
+      "rate": "x0.08",
+      "note": "综合73-优-适合轻量",
+      "entity": [
+        {
+          "source": "SuperCLUE-Coding",
+          "raw": 1241.9,
+          "scale": 1500,
+          "weight": 15,
+          "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 60.1,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "qwen3.8-max": {
+      "score": 70,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x1.5",
+      "note": "综合70-良-适合编程",
+      "entity": [
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 65,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "qwen4-max": {
+      "score": 66,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.53",
+      "note": "综合66-良-适合推理",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 61.61,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "AA",
+          "raw": 39,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "LiveBench2",
+          "raw": 57.36,
+          "scale": 87.36,
+          "weight": 25,
+          "url": "https://livebench.ai/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 66.4,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 24,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "recursive/flint-v1.1:free": {
+      "score": 76,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "免费",
+      "note": "综合76-优-适合编程",
+      "entity": [
+        {
+          "source": "OfficialCard",
+          "raw": 76.6,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://docs.recursive.com/models/benchmarks",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
+    },
+    "smodel": {
+      "score": null,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x8.0",
+      "note": "综合待评"
+    },
+    "space-bunny": {
+      "score": 73,
+      "grade": "优",
+      "tag": "办公",
+      "rate": "x0.08",
+      "note": "综合73-优-适合办公",
+      "entity": [
+        {
+          "source": "AIBENCHY",
+          "raw": 7,
+          "scale": 10,
+          "weight": 10,
+          "url": "https://aibenchy.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
+    },
+    "stealth/glyph-cluster": {
+      "score": 45,
       "grade": "差",
       "tag": "办公",
       "rate": "免费",
-      "note": "综合56-差-适合办公"
+      "note": "综合45-差-适合办公",
+      "entity": [
+        {
+          "source": "StealthMark",
+          "raw": 18.9,
+          "scale": 100,
+          "weight": 10,
+          "url": "https://stealthmodels.com/benchmarks/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
+    },
+    "step-5": {
+      "score": 66,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.33",
+      "note": "综合66-良-适合推理",
+      "entity": [
+        {
+          "source": "AA",
+          "raw": 37,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 63.4,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 36,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
+    },
+    "step-5-preview": {
+      "score": 57,
+      "grade": "差",
+      "tag": "推理",
+      "rate": "x0.61",
+      "note": "综合57-差-适合推理",
+      "entity": [
+        {
+          "source": "SuperCLUE",
+          "raw": 41.23,
+          "scale": 100,
+          "weight": 15,
+          "url": "https://superclueai.com/generalpage",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
+    },
+    "ultimate": {
+      "score": null,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x2.0",
+      "note": "综合待评"
+    },
+    "upstage/solar-mini-4-5-free": {
+      "score": 59,
+      "grade": "差",
+      "tag": "办公",
+      "rate": "免费",
+      "note": "综合59-差-适合办公",
+      "entity": [
+        {
+          "source": "AIBENCHY",
+          "raw": 7.4,
+          "scale": 10,
+          "weight": 10,
+          "url": "https://aibenchy.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "AA",
+          "raw": 24,
+          "scale": 65,
+          "weight": 40,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        },
+        {
+          "source": "BenchLeaderIndex",
+          "raw": 52.5,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://www.benchleader.com/",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        },
+        {
+          "source": "OpenRouterAA",
+          "raw": 23,
+          "scale": 65,
+          "weight": 20,
+          "url": "https://openrouter.ai/api/v1/models",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": true
+        }
+      ]
     },
     "~recursive/flint-latest:free": {
-      "score": 64,
-      "grade": "良",
+      "score": 76,
+      "grade": "优",
       "tag": "编程",
       "rate": "免费",
-      "note": "综合64-良-适合编程"
+      "note": "综合76-优-适合编程",
+      "entity": [
+        {
+          "source": "OfficialCard",
+          "raw": 76.6,
+          "scale": 100,
+          "weight": 20,
+          "url": "https://docs.recursive.com/models/benchmarks",
+          "collectedAt": "2026-12-24T07:38:16.840Z",
+          "fallback": false
+        }
+      ]
+    }
+  },
+  "calibratedAt": "2026-12-24T07:38:22.381Z",
+  "calibration": {
+    "k": 0.5423,
+    "b": 34.6939,
+    "anchors": 8,
+    "evidenceFetchedAt": "2026-12-24T07:38:16.840Z"
+  },
+  "liveSources": {
+    "fetchedAt": "2026-12-24T07:34:13.732Z",
+    "status": {
+      "benchleader": {
+        "ok": true,
+        "count": 401,
+        "ms": 1248,
+        "url": "https://www.benchleader.com/",
+        "via": "http://127.0.0.1:7897"
+      },
+      "aa": {
+        "ok": true,
+        "count": 43,
+        "ms": 955,
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "via": "http://127.0.0.1:7897"
+      },
+      "openrouter": {
+        "ok": true,
+        "count": 424,
+        "ms": 898,
+        "url": "https://openrouter.ai/api/v1/models",
+        "via": "http://127.0.0.1:7897"
+      },
+      "llmstats": {
+        "ok": true,
+        "count": 2,
+        "ms": 1474,
+        "url": "https://llm-stats.com/",
+        "via": "http://127.0.0.1:7897"
+      }
     }
   }
 }

@@ -1,0 +1,16 @@
+{
+  "description": "官方确认的同一模型/路由别名：指向已有权威实体分数的键，复用真实实体分，不是按名字猜分",
+  "aliases": {
+    "qwen3.8-max": "qwen-3.8-max",
+    "qmodel_38max": "qwen-3.8-max",
+    "qmodel_latest": "qwen4-max",
+    "qfmodel": "qwen3.8-flash",
+    "dmodel": "deepseek-v4-pro",
+    "gmodel": "glm-5.3",
+    "gfmodel": "glm-5.3-flash",
+    "kmodel": "kimi-k2.8-preview",
+    "kmodel_latest": "kimi-k3.1-pro",
+    "hy4.1-flash-paid": "hy4.1-flash",
+    "~recursive/flint-latest:free": "recursive/flint-v1.1:free"
+  }
+}
