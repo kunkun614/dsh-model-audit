@@ -79,7 +79,7 @@
 
 - 权威榜查不到，就换其他能查到该模型真实分数的网站。
 - 全都没查到，就写 `综合待评`，绝不因为名字里带 `flash` 或 `opus` 瞎给分。
-- 证据文件带 `fetchedAt` 和来源 URL，报告里原样列出来，哪来的分一眼能核。
+- 证据文件带 `fetchedAt` 和来源 URL，报告里原样列出来，哪来的分一眼能核。证据超过 6 小时会被标 `[STALE]`，必须先重抓当下榜单再复跑。
 
 ### 5. 一份能对着排查的报告
 
@@ -250,7 +250,7 @@ const OUT_DIR = 'C:/Users/Administrator/Downloads'
 - 两处 `disabledModels` 内容一致，没有一边关了一边还开着
 - `node --check` 对 `index.js` 和 `pack.js` 都通过
 - 报告里没有按名字估的分；查不到真实分数的写 `综合待评`
-- `entity-evidence.json` 的 `fetchedAt` 是当次采集时间，每条来源带 URL
+- `entity-evidence.json` 的 `fetchedAt` 是当次采集时间，每条来源带 URL，报告里没有 `[STALE]`
 - 报告和输出里看不到任何 key、token 或凭据文件内容
 - 重启 DSH 后，下拉列表、当前按钮、设置页三处备注都能看到
 

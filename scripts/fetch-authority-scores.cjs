@@ -87,7 +87,11 @@ let sx = 0, sy = 0, sxx = 0, sxy = 0
 for (const p of pts) { sx += p.x; sy += p.target; sxx += p.x * p.x; sxy += p.x * p.target }
 const k = n >= 2 ? (n * sxy - sx * sy) / (n * sxx - sx * sx) : 1
 const b = n >= 2 ? (sy - k * sx) / n : 0
+const MAX_AGE_MS = Number(process.env.AUDIT_MAX_EVIDENCE_AGE_MS || 6 * 3600 * 1000)
+const ageMs = Date.now() - Date.parse(ev.fetchedAt || '')
+const stale = !ev.fetchedAt || !Number.isFinite(ageMs) || ageMs > MAX_AGE_MS
 console.log(`evidence=${(ev.rows || []).length} sources=${(ev.sources || []).length} anchors=${n} calibration k=${k.toFixed(4)} b=${b.toFixed(4)}`)
+if (stale) console.log(`[STALE] 证据采集时间 ${ev.fetchedAt || '缺失'} 已超过 ${(MAX_AGE_MS / 3600000).toFixed(0)} 小时，请重新实时抓取并覆盖 data/entity-evidence.json`)
 
 let updated = 0, fallbackCount = 0
 const unmatched = []
@@ -108,11 +112,12 @@ for (const [key, v] of Object.entries(table.models)) {
   if (rows.some((r) => r.fallback)) fallbackCount++
 }
 table.calibratedAt = new Date().toISOString()
-table.calibration = { k: Number(k.toFixed(4)), b: Number(b.toFixed(4)), anchors: n, evidenceFetchedAt: ev.fetchedAt || '' }
+table.calibration = { k: Number(k.toFixed(4)), b: Number(b.toFixed(4)), anchors: n, evidenceFetchedAt: ev.fetchedAt || '', stale }
 fs.writeFileSync(DATA, JSON.stringify(table, null, 2), 'utf8')
 fs.writeFileSync(OUT, JSON.stringify({
   fetchedAt: new Date().toISOString(),
   evidenceFetchedAt: ev.fetchedAt || '',
+  stale,
   sources: ev.sources || [],
   byKey,
   calibration: table.calibration

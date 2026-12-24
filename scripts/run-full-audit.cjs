@@ -188,8 +188,11 @@ async function main() {
 
   // 报告
   const lines = ['# DSH 模型自动审计报告', '', `- 时间：${new Date().toLocaleString('zh-CN', { hour12: false })}`,
-    `- 目标 ${results.length} / 连通 ${ok.length} / 关闭持续故障 ${close.length} / 保留限流 ${keep.length}`, '',
-    '## 连通模型评分', '', '| 模型 | 备注 | 倍率 | 延迟 |', '|---|---|---:|---:|']
+    `- 目标 ${results.length} / 连通 ${ok.length} / 关闭持续故障 ${close.length} / 保留限流 ${keep.length}`]
+  if (table.calibration && table.calibration.stale) {
+    lines.push('', `> [STALE] 评分证据采集于 ${table.calibration.evidenceFetchedAt || '未知'}，已超过 6 小时，请重新实时抓取当下榜单并复跑。`)
+  }
+  lines.push('', '## 连通模型评分', '', '| 模型 | 备注 | 倍率 | 延迟 |', '|---|---|---:|---:|')
   for (const r of ok) {
     const k = r.bare.toLowerCase()
     lines.push(`| ${r.id} | ${notes[k].note} | ${rates[k]} | ${r.ms}ms |`)
