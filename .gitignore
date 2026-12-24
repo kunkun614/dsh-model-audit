@@ -1,0 +1,6 @@
+*.bak-*
+*.log
+node_modules/
+api-key
+.credentials.yaml
+.DS_Store

@@ -1,0 +1,536 @@
+{
+  "version": "2026-12-24",
+  "gradeRule": {
+    "优": ">=72",
+    "良": "60-71",
+    "差": "<60"
+  },
+  "tags": [
+    "编程",
+    "推理",
+    "办公",
+    "轻量"
+  ],
+  "noteFormat": "综合NN-优/良/差-适合标签",
+  "rateFormat": "xN | 免费 | 默认",
+  "models": {
+    "auto": {
+      "score": 68,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.5",
+      "note": "综合68-良-适合编程"
+    },
+    "balanced-model": {
+      "score": 64,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.50",
+      "note": "综合64-良-适合办公"
+    },
+    "cmodel": {
+      "score": 78,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x4.0",
+      "note": "综合78-优-适合推理"
+    },
+    "code-review-judge": {
+      "score": 55,
+      "grade": "差",
+      "tag": "编程",
+      "rate": "默认",
+      "note": "综合55-差-适合编程"
+    },
+    "deep-model": {
+      "score": 68,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x1.00",
+      "note": "综合68-良-适合推理"
+    },
+    "deepseek-v3.1": {
+      "score": 58,
+      "grade": "差",
+      "tag": "办公",
+      "rate": "x0.5",
+      "note": "综合58-差-适合办公"
+    },
+    "deepseek-v4-flash": {
+      "score": 68,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.1",
+      "note": "综合68-良-适合编程"
+    },
+    "deepseek-v4-flash-0731": {
+      "score": 68,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.1",
+      "note": "综合68-良-适合编程"
+    },
+    "deepseek-v4-pro": {
+      "score": 65,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.36",
+      "note": "综合65-良-适合推理"
+    },
+    "deepseek-v4-pro-0813": {
+      "score": 65,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.36",
+      "note": "综合65-良-适合推理"
+    },
+    "deepseek-v4.1-flash": {
+      "score": 72,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.06",
+      "note": "综合72-优-适合编程"
+    },
+    "deepseek-v4.1-flash-1017": {
+      "score": 72,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.06",
+      "note": "综合72-优-适合编程"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "score": 72,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.06",
+      "note": "综合72-优-适合编程"
+    },
+    "dfmodel": {
+      "score": 68,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.1",
+      "note": "综合68-良-适合轻量"
+    },
+    "dmodel": {
+      "score": 65,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.5",
+      "note": "综合65-良-适合推理"
+    },
+    "doubao-2.0-mini": {
+      "score": 56,
+      "grade": "差",
+      "tag": "轻量",
+      "rate": "默认",
+      "note": "综合56-差-适合轻量"
+    },
+    "doubao-seed-2.0-code": {
+      "score": 59,
+      "grade": "差",
+      "tag": "编程",
+      "rate": "x0.39",
+      "note": "综合59-差-适合编程"
+    },
+    "doubao-seed-2.1-pro": {
+      "score": 64,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.8",
+      "note": "综合64-良-适合办公"
+    },
+    "doubao-seed-2.1-turbo": {
+      "score": 61,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.2",
+      "note": "综合61-良-适合办公"
+    },
+    "doubao-seed-2.2-turbo": {
+      "score": 62,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.11",
+      "note": "综合62-良-适合办公"
+    },
+    "doubao-seed-code": {
+      "score": 59,
+      "grade": "差",
+      "tag": "编程",
+      "rate": "x0.06",
+      "note": "综合59-差-适合编程"
+    },
+    "efficient": {
+      "score": 62,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.3",
+      "note": "综合62-良-适合轻量"
+    },
+    "fast-model": {
+      "score": 60,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.15",
+      "note": "综合60-良-适合轻量"
+    },
+    "gemini-4-hydrogen": {
+      "score": 78,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "默认",
+      "note": "综合78-优-适合推理"
+    },
+    "gemini-helium": {
+      "score": 80,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "默认",
+      "note": "综合80-优-适合推理"
+    },
+    "gfmodel": {
+      "score": 63,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.1",
+      "note": "综合63-良-适合轻量"
+    },
+    "glm-4.7": {
+      "score": 58,
+      "grade": "差",
+      "tag": "轻量",
+      "rate": "x0.38",
+      "note": "综合58-差-适合轻量"
+    },
+    "glm-5.1": {
+      "score": 62,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.83",
+      "note": "综合62-良-适合办公"
+    },
+    "glm-5.2": {
+      "score": 64,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.79",
+      "note": "综合64-良-适合编程"
+    },
+    "glm-5.3": {
+      "score": 66,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.78",
+      "note": "综合66-良-适合编程"
+    },
+    "glm-5.3-flash": {
+      "score": 63,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.08",
+      "note": "综合63-良-适合轻量"
+    },
+    "glm-5.3-flashx": {
+      "score": 64,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.31",
+      "note": "综合64-良-适合编程"
+    },
+    "glm-5.4": {
+      "score": 66,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.78",
+      "note": "综合66-良-适合编程"
+    },
+    "glm-5v-turbo": {
+      "score": 60,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.51",
+      "note": "综合60-良-适合办公"
+    },
+    "gmodel": {
+      "score": 66,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.8",
+      "note": "综合66-良-适合编程"
+    },
+    "hy4.1-flash": {
+      "score": 62,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "免费",
+      "note": "综合62-良-适合办公"
+    },
+    "hy4.1-flash-paid": {
+      "score": 62,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "免费",
+      "note": "综合62-良-适合办公"
+    },
+    "hy4std": {
+      "score": 66,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.29",
+      "note": "综合66-良-适合办公"
+    },
+    "kimi-k2.5": {
+      "score": 58,
+      "grade": "差",
+      "tag": "编程",
+      "rate": "x0.48",
+      "note": "综合58-差-适合编程"
+    },
+    "kimi-k2.6": {
+      "score": 58,
+      "grade": "差",
+      "tag": "编程",
+      "rate": "x0.75",
+      "note": "综合58-差-适合编程"
+    },
+    "kimi-k2.8-preview": {
+      "score": 74,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.77",
+      "note": "综合74-优-适合编程"
+    },
+    "kimi-k3": {
+      "score": 76,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x1.83",
+      "note": "综合76-优-适合编程"
+    },
+    "kimi-k3-1": {
+      "score": 76,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x1.62",
+      "note": "综合76-优-适合推理"
+    },
+    "kimi-k3.1-pro": {
+      "score": 76,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x1.2",
+      "note": "综合76-优-适合推理"
+    },
+    "kimi-k3.2-flash": {
+      "score": 74,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.10",
+      "note": "综合74-优-适合编程"
+    },
+    "kmodel": {
+      "score": 74,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x0.8",
+      "note": "综合74-优-适合编程"
+    },
+    "kmodel_latest": {
+      "score": 76,
+      "grade": "优",
+      "tag": "编程",
+      "rate": "x1.4",
+      "note": "综合76-优-适合编程"
+    },
+    "mimo-v2.6-flash": {
+      "score": 60,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.06",
+      "note": "综合60-良-适合办公"
+    },
+    "mimo-v2.6-pro": {
+      "score": 62,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.15",
+      "note": "综合62-良-适合办公"
+    },
+    "minimax-m2.7": {
+      "score": 57,
+      "grade": "差",
+      "tag": "办公",
+      "rate": "x0.27",
+      "note": "综合57-差-适合办公"
+    },
+    "minimax-m3": {
+      "score": 60,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.26",
+      "note": "综合60-良-适合轻量"
+    },
+    "minimax-m3.1-flash": {
+      "score": 61,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.09",
+      "note": "综合61-良-适合轻量"
+    },
+    "minimax-m4": {
+      "score": 70,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.37",
+      "note": "综合70-良-适合推理"
+    },
+    "minimax-m4-highspeed": {
+      "score": 70,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.75",
+      "note": "综合70-良-适合推理"
+    },
+    "mmodel": {
+      "score": 60,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.2",
+      "note": "综合60-良-适合轻量"
+    },
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+      "score": 40,
+      "grade": "差",
+      "tag": "轻量",
+      "rate": "免费",
+      "note": "综合40-差-适合轻量"
+    },
+    "performance": {
+      "score": 69,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x1.1",
+      "note": "综合69-良-适合编程"
+    },
+    "qfmodel": {
+      "score": 65,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "免费",
+      "note": "综合65-良-适合轻量"
+    },
+    "qmodel": {
+      "score": 62,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.1",
+      "note": "综合62-良-适合办公"
+    },
+    "qmodel_38max": {
+      "score": 69,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.5",
+      "note": "综合69-良-适合编程"
+    },
+    "qmodel_latest": {
+      "score": 69,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x0.5",
+      "note": "综合69-良-适合编程"
+    },
+    "qwen-3.5": {
+      "score": 58,
+      "grade": "差",
+      "tag": "办公",
+      "rate": "x0.26",
+      "note": "综合58-差-适合办公"
+    },
+    "qwen3.8-flash": {
+      "score": 65,
+      "grade": "良",
+      "tag": "轻量",
+      "rate": "x0.08",
+      "note": "综合65-良-适合轻量"
+    },
+    "qwen3.8-max": {
+      "score": 69,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "x1.5",
+      "note": "综合69-良-适合编程"
+    },
+    "qwen4-max": {
+      "score": 69,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.53",
+      "note": "综合69-良-适合推理"
+    },
+    "recursive/flint-v1.1:free": {
+      "score": 64,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "免费",
+      "note": "综合64-良-适合编程"
+    },
+    "smodel": {
+      "score": 80,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x8.0",
+      "note": "综合80-优-适合推理"
+    },
+    "space-bunny": {
+      "score": 61,
+      "grade": "良",
+      "tag": "办公",
+      "rate": "x0.08",
+      "note": "综合61-良-适合办公"
+    },
+    "stealth/glyph-cluster": {
+      "score": 38,
+      "grade": "差",
+      "tag": "办公",
+      "rate": "免费",
+      "note": "综合38-差-适合办公"
+    },
+    "step-5": {
+      "score": 60,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.33",
+      "note": "综合60-良-适合推理"
+    },
+    "step-5-preview": {
+      "score": 60,
+      "grade": "良",
+      "tag": "推理",
+      "rate": "x0.61",
+      "note": "综合60-良-适合推理"
+    },
+    "ultimate": {
+      "score": 72,
+      "grade": "优",
+      "tag": "推理",
+      "rate": "x2.0",
+      "note": "综合72-优-适合推理"
+    },
+    "upstage/solar-mini-4-5-free": {
+      "score": 56,
+      "grade": "差",
+      "tag": "办公",
+      "rate": "免费",
+      "note": "综合56-差-适合办公"
+    },
+    "~recursive/flint-latest:free": {
+      "score": 64,
+      "grade": "良",
+      "tag": "编程",
+      "rate": "免费",
+      "note": "综合64-良-适合编程"
+    }
+  }
+}
