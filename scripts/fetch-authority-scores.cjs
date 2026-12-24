@@ -65,6 +65,22 @@ for (const [key, source, raw] of (ev.rows || [])) {
   push(key, source, raw, srcMeta[source]?.url || '', !!srcMeta[source]?.fallback)
 }
 
+// AI 跨标准折算证据：新闻、公告、个人评测、社区实测等非标准化信息源
+const aiNotes = Array.isArray(ev.aiNotes) ? ev.aiNotes : []
+for (const note of aiNotes) {
+  const score = Number(note.equivalentScore)
+  if (!note.model || !Number.isFinite(score)) continue
+  const row = {
+    source: 'AISynthesis', raw: score, scale: 100,
+    weight: Number(note.weight) || 15,
+    url: Array.isArray(note.sources) ? note.sources.join(' | ') : '',
+    collectedAt: ev.fetchedAt || '',
+    reason: note.reason || '',
+    fallback: true
+  }
+  ;(byKey[String(note.model).toLowerCase()] ||= []).push(row)
+}
+
 // 官方确认的同一模型别名：复用真实实体分数，不是按名字猜分
 for (const [alias, target] of Object.entries(aliases)) {
   if (byKey[target.toLowerCase()] && !byKey[alias.toLowerCase()]) {
@@ -119,6 +135,7 @@ fs.writeFileSync(OUT, JSON.stringify({
   evidenceFetchedAt: ev.fetchedAt || '',
   stale,
   sources: ev.sources || [],
+  aiNotes,
   byKey,
   calibration: table.calibration
 }, null, 2), 'utf8')

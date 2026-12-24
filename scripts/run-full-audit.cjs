@@ -207,12 +207,18 @@ async function main() {
     lines.push('', '## 保留（限流/解禁）', '', '| 模型 | 尝试 | 状态 | 错误 |', '|---|---|---|---|')
     for (const r of keep) lines.push(`| ${r.id} | ${r.attempts} | ${r.status} | ${r.error.replace(/\|/g, '/')} |`)
   }
-  if (noEntity.length) lines.push('', '## 无权威分（已查其他网站仍无，标综合待评）', '', ...noEntity.map((g) => `- ${g}`))
+  if (noEntity.length) lines.push('', '## 无分（全层级信息源均无线索，标综合待评）', '', ...noEntity.map((g) => `- ${g}`))
   const ev = JSON.parse(fs.readFileSync(path.join(SKILL, 'data', 'entity-evidence.json'), 'utf8'))
   lines.push('', '## 本次评分证据来源（由 AI 当场实时发现）', '', `- 证据采集时间：${ev.fetchedAt || '未标注'}`,
     `- 锚点标定：${JSON.stringify(table.calibration)}`, '', '| 来源 | 尺度 | 权重 | 实时 URL |', '|---|---:|---:|---|')
   for (const s of (ev.sources || [])) lines.push(`| ${s.name} | ${s.max} | ${s.weight} | ${s.url || ''} |`)
   lines.push('', `- 证据条数：${(ev.rows || []).length}`)
+  if (ev.aiNotes && ev.aiNotes.length) {
+    lines.push('', '## AI 跨源折算依据（新闻 / 公告 / 个人评测 / 社区实测）', '', '| 模型 | 等效分 | 权重 | 依据 | 信息源 |', '|---|---:|---:|---|---|')
+    for (const n of ev.aiNotes) {
+      lines.push(`| ${n.model} | ${n.equivalentScore} | ${n.weight || 15} | ${String(n.reason || '').replace(/\|/g, '/')} | ${(n.sources || []).join(' , ').replace(/\|/g, '/')} |`)
+    }
+  }
   lines.push('', '## 备份', '', ...backups.map((b) => `- ${b}`), '', '重启 DSH 后菜单、当前按钮、设置页同时生效。')
   const report = path.join(OUT_DIR, 'model-audit-auto-report.md')
   fs.writeFileSync(report, lines.join('\n'), 'utf8')

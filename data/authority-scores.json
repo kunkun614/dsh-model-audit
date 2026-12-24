@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-24T07:44:10.486Z",
-  "evidenceFetchedAt": "2026-12-24T07:43:25.852Z",
+  "fetchedAt": "2026-12-24T07:56:14.762Z",
+  "evidenceFetchedAt": "2026-12-24T07:56:13.394Z",
   "stale": false,
   "sources": [
     {
@@ -67,6 +67,40 @@
       "fallback": true
     }
   ],
+  "aiNotes": [
+    {
+      "model": "deepseek-v4-flash-0731",
+      "equivalentScore": 65,
+      "weight": 20,
+      "sources": [
+        "https://benchgecko.ai/model/deepseek-v4-flash-0731",
+        "https://superindex.app/models/deepseek/deepseek-v4-flash-0731",
+        "http://morphllm.com/deepseek-v4-flash"
+      ],
+      "reason": "三源交叉：BenchGecko 68.2(#30/197)、SuperIndex 62.7(#69/201)、ECI 154.3(#64/135)；AA Intelligence Index 34，比同系 V4.1 Flash 39 低 5 点，而 V4.1 Flash 在锚点表约 74，故折算保守取 65。"
+    },
+    {
+      "model": "glm-5v-turbo",
+      "equivalentScore": 58,
+      "weight": 15,
+      "sources": [
+        "https://lmspeed.net/model/glm-5v-turbo",
+        "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo",
+        "https://www.zhipuai.cn/en/research/156"
+      ],
+      "reason": "LMSpeed Overall 65.0(#80/193) 与 AA Intelligence Index 23.5(#76/142) 尺度不同但名次接近；官方模型卡显示视觉编程领先、纯文本 CC-Backend 22.8 接近 Claude Opus 4.6 的 26.9，综合折算取 58，编程类证据强。"
+    },
+    {
+      "model": "doubao-seed-2.1-turbo",
+      "equivalentScore": 66,
+      "weight": 15,
+      "sources": [
+        "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf",
+        "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-2-1-turbo"
+      ],
+      "reason": "官方模型卡横向对比：Workspace Bench 54.7 接近 Claude-4.7-Opus 55.1，MCP-Atlas 80.3 高于其 79.1，Toolathlon 49.1 低于 GPT-5.5 的 55.6，OSWorld 76.4；同档略低，折算取 66。"
+    }
+  ],
   "byKey": {
     "gemini-4-argon": [
       {
@@ -75,7 +109,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -86,7 +120,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -97,7 +131,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -106,7 +140,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -115,7 +149,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -124,7 +158,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -133,7 +167,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -144,7 +178,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -153,7 +187,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -162,7 +196,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -171,7 +205,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -180,7 +214,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -189,7 +223,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -198,7 +232,7 @@
         "scale": 59.9,
         "weight": 15,
         "url": "https://llm-stats.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -209,7 +243,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -220,7 +254,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -229,7 +263,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -238,7 +272,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -247,7 +281,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -256,7 +290,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -267,7 +301,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -278,7 +312,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -287,7 +321,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -296,7 +330,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -307,7 +341,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -318,7 +352,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -327,7 +361,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -338,7 +372,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -349,7 +383,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -358,7 +392,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -369,7 +403,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -378,7 +412,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -387,7 +421,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -396,7 +430,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -405,7 +439,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -416,7 +450,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -425,7 +459,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -436,7 +470,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -445,7 +479,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -454,7 +488,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -463,7 +497,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -472,7 +506,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -483,7 +517,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -492,7 +526,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -503,7 +537,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -514,7 +548,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -523,7 +557,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -534,7 +568,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -543,7 +577,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -554,7 +588,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -563,7 +597,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -574,7 +608,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -583,7 +617,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -594,7 +628,7 @@
         "scale": 100,
         "weight": 10,
         "url": "https://stealthmodels.com/benchmarks/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -605,7 +639,7 @@
         "scale": 10,
         "weight": 10,
         "url": "https://aibenchy.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -616,7 +650,7 @@
         "scale": 10,
         "weight": 10,
         "url": "https://aibenchy.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -625,7 +659,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -634,7 +668,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -643,7 +677,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -654,7 +688,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://docs.recursive.com/models/benchmarks",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -665,7 +699,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://docs.recursive.com/models/benchmarks",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -676,7 +710,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://docs.recursive.com/models/benchmarks",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       }
     ],
@@ -687,7 +721,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -696,7 +730,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -705,7 +739,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -714,7 +748,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -725,7 +759,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -734,7 +768,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -743,7 +777,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -752,7 +786,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -763,7 +797,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -772,7 +806,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -783,7 +817,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -792,7 +826,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -801,7 +835,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -810,7 +844,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -821,7 +855,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -830,7 +864,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -839,7 +873,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -848,7 +882,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -859,7 +893,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -868,7 +902,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -877,7 +911,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -886,7 +920,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -897,7 +931,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false
       },
       {
@@ -906,7 +940,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -915,7 +949,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -926,7 +960,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -937,7 +971,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       },
       {
@@ -946,7 +980,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -957,7 +991,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -968,7 +1002,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -979,7 +1013,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -990,7 +1024,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -1001,7 +1035,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -1012,7 +1046,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -1023,7 +1057,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -1034,7 +1068,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true
       }
     ],
@@ -1045,7 +1079,43 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
+        "fallback": true
+      }
+    ],
+    "deepseek-v4-flash-0731": [
+      {
+        "source": "AISynthesis",
+        "raw": 65,
+        "scale": 100,
+        "weight": 20,
+        "url": "https://benchgecko.ai/model/deepseek-v4-flash-0731 | https://superindex.app/models/deepseek/deepseek-v4-flash-0731 | http://morphllm.com/deepseek-v4-flash",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
+        "reason": "三源交叉：BenchGecko 68.2(#30/197)、SuperIndex 62.7(#69/201)、ECI 154.3(#64/135)；AA Intelligence Index 34，比同系 V4.1 Flash 39 低 5 点，而 V4.1 Flash 在锚点表约 74，故折算保守取 65。",
+        "fallback": true
+      }
+    ],
+    "glm-5v-turbo": [
+      {
+        "source": "AISynthesis",
+        "raw": 58,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://lmspeed.net/model/glm-5v-turbo | https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo | https://www.zhipuai.cn/en/research/156",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
+        "reason": "LMSpeed Overall 65.0(#80/193) 与 AA Intelligence Index 23.5(#76/142) 尺度不同但名次接近；官方模型卡显示视觉编程领先、纯文本 CC-Backend 22.8 接近 Claude Opus 4.6 的 26.9，综合折算取 58，编程类证据强。",
+        "fallback": true
+      }
+    ],
+    "doubao-seed-2.1-turbo": [
+      {
+        "source": "AISynthesis",
+        "raw": 66,
+        "scale": 100,
+        "weight": 15,
+        "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf | https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-2-1-turbo",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
+        "reason": "官方模型卡横向对比：Workspace Bench 54.7 接近 Claude-4.7-Opus 55.1，MCP-Atlas 80.3 高于其 79.1，Toolathlon 49.1 低于 GPT-5.5 的 55.6，OSWorld 76.4；同档略低，折算取 66。",
         "fallback": true
       }
     ],
@@ -1056,7 +1126,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "qwen-3.8-max"
       }
@@ -1068,7 +1138,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "qwen4-max"
       },
@@ -1078,7 +1148,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "qwen4-max"
       },
@@ -1088,7 +1158,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "qwen4-max"
       },
@@ -1098,7 +1168,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "qwen4-max"
       },
@@ -1108,7 +1178,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "qwen4-max"
       }
@@ -1120,7 +1190,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "qwen3.8-flash"
       },
@@ -1130,7 +1200,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "qwen3.8-flash"
       }
@@ -1142,7 +1212,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "deepseek-v4-pro"
       },
@@ -1152,7 +1222,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "deepseek-v4-pro"
       }
@@ -1164,7 +1234,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "glm-5.3"
       },
@@ -1174,7 +1244,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "glm-5.3"
       }
@@ -1186,7 +1256,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "glm-5.3-flash"
       },
@@ -1196,7 +1266,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "glm-5.3-flash"
       },
@@ -1206,7 +1276,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "glm-5.3-flash"
       },
@@ -1216,7 +1286,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "glm-5.3-flash"
       },
@@ -1226,7 +1296,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "glm-5.3-flash"
       }
@@ -1238,7 +1308,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "kimi-k2.8-preview"
       }
@@ -1250,7 +1320,7 @@
         "scale": 100,
         "weight": 15,
         "url": "https://superclueai.com/generalpage",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "kimi-k3.1-pro"
       },
@@ -1260,7 +1330,7 @@
         "scale": 1500,
         "weight": 15,
         "url": "https://www.superclueai.com/arena?type=coding&tab=webcodingboard",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "kimi-k3.1-pro"
       },
@@ -1270,7 +1340,7 @@
         "scale": 65,
         "weight": 40,
         "url": "https://artificialanalysis.ai/leaderboards/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "kimi-k3.1-pro"
       },
@@ -1280,7 +1350,7 @@
         "scale": 87.36,
         "weight": 25,
         "url": "https://livebench.ai/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": false,
         "aliasOf": "kimi-k3.1-pro"
       },
@@ -1290,7 +1360,7 @@
         "scale": 100,
         "weight": 20,
         "url": "https://www.benchleader.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "kimi-k3.1-pro"
       },
@@ -1300,7 +1370,7 @@
         "scale": 65,
         "weight": 20,
         "url": "https://openrouter.ai/api/v1/models",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "kimi-k3.1-pro"
       },
@@ -1310,7 +1380,7 @@
         "scale": 59.9,
         "weight": 15,
         "url": "https://llm-stats.com/",
-        "collectedAt": "2026-12-24T07:43:25.852Z",
+        "collectedAt": "2026-12-24T07:56:13.394Z",
         "fallback": true,
         "aliasOf": "kimi-k3.1-pro"
       }
@@ -1320,7 +1390,7 @@
     "k": 0.5423,
     "b": 34.6939,
     "anchors": 8,
-    "evidenceFetchedAt": "2026-12-24T07:43:25.852Z",
+    "evidenceFetchedAt": "2026-12-24T07:56:13.394Z",
     "stale": false
   }
 }

@@ -1,6 +1,6 @@
 {
   "description": "实时实体分数证据表：每次加载技能时由 AI 自行发现可用榜单并当场抓取覆盖，禁止按模型名猜分",
-  "fetchedAt": "2026-12-24T07:43:25.852Z",
+  "fetchedAt": "2026-12-24T07:56:13.394Z",
   "sources": [
     {
       "name": "AA",
@@ -562,5 +562,39 @@
       "LLMStats",
       52
     ]
+  ],
+  "aiNotes": [
+    {
+      "model": "deepseek-v4-flash-0731",
+      "equivalentScore": 65,
+      "weight": 20,
+      "sources": [
+        "https://benchgecko.ai/model/deepseek-v4-flash-0731",
+        "https://superindex.app/models/deepseek/deepseek-v4-flash-0731",
+        "http://morphllm.com/deepseek-v4-flash"
+      ],
+      "reason": "三源交叉：BenchGecko 68.2(#30/197)、SuperIndex 62.7(#69/201)、ECI 154.3(#64/135)；AA Intelligence Index 34，比同系 V4.1 Flash 39 低 5 点，而 V4.1 Flash 在锚点表约 74，故折算保守取 65。"
+    },
+    {
+      "model": "glm-5v-turbo",
+      "equivalentScore": 58,
+      "weight": 15,
+      "sources": [
+        "https://lmspeed.net/model/glm-5v-turbo",
+        "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo",
+        "https://www.zhipuai.cn/en/research/156"
+      ],
+      "reason": "LMSpeed Overall 65.0(#80/193) 与 AA Intelligence Index 23.5(#76/142) 尺度不同但名次接近；官方模型卡显示视觉编程领先、纯文本 CC-Backend 22.8 接近 Claude Opus 4.6 的 26.9，综合折算取 58，编程类证据强。"
+    },
+    {
+      "model": "doubao-seed-2.1-turbo",
+      "equivalentScore": 66,
+      "weight": 15,
+      "sources": [
+        "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf",
+        "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-2-1-turbo"
+      ],
+      "reason": "官方模型卡横向对比：Workspace Bench 54.7 接近 Claude-4.7-Opus 55.1，MCP-Atlas 80.3 高于其 79.1，Toolathlon 49.1 低于 GPT-5.5 的 55.6，OSWorld 76.4；同档略低，折算取 66。"
+    }
   ]
 }
