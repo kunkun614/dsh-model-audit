@@ -6,9 +6,11 @@
     "qmodel_latest": "qwen4-max",
     "qfmodel": "qwen3.8-flash",
     "dmodel": "deepseek-v4-pro",
+    "dfmodel": "deepseek-v4-flash",
+    "mmodel": "minimax-m3",
     "gmodel": "glm-5.3",
     "gfmodel": "glm-5.3-flash",
-    "kmodel": "kimi-k2.8-preview",
+    "kmodel": "kimi-k2.6",
     "kmodel_latest": "kimi-k3.1-pro",
     "hy4.1-flash-paid": "hy4.1-flash",
     "~recursive/flint-latest:free": "recursive/flint-v1.1:free"

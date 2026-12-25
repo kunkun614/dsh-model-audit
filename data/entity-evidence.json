@@ -1,18 +1,30 @@
 {
-  "description": "实时实体分数证据表：每次加载技能时由 AI 自行发现可用榜单并当场抓取覆盖，禁止按模型名猜分",
-  "fetchedAt": "2026-12-24T07:56:13.394Z",
+  "description": "实时实体分数证据表：2026-12-25 当场实时搜索抓取，禁止按模型名猜分",
+  "fetchedAt": "2026-12-25T13:48:50.830Z",
   "sources": [
     {
       "name": "AA",
-      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "url": "https://artificialanalysis.ai/embed/llm-leaderboard",
       "max": 65,
       "weight": 40
     },
     {
+      "name": "AAv5",
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
+      "max": 65,
+      "weight": 20
+    },
+    {
       "name": "LiveBench2",
-      "url": "https://livebench.ai/",
-      "max": 87.36,
-      "weight": 25
+      "url": "https://livebench.ai/?t=1",
+      "max": 87.4,
+      "weight": 30
+    },
+    {
+      "name": "SuperIndex",
+      "url": "https://superindex.app/",
+      "max": 100,
+      "weight": 20
     },
     {
       "name": "SuperCLUE",
@@ -27,195 +39,80 @@
       "weight": 15
     },
     {
-      "name": "StealthMark",
-      "url": "https://stealthmodels.com/benchmarks/",
-      "max": 100,
-      "weight": 10
-    },
-    {
-      "name": "AIBENCHY",
-      "url": "https://aibenchy.com/",
-      "max": 10,
-      "weight": 10
-    },
-    {
-      "name": "OfficialCard",
-      "url": "https://docs.recursive.com/models/benchmarks",
+      "name": "BenchLeaderIndex",
+      "url": "https://www.benchleader.com/zh/best/chinese-llm",
       "max": 100,
       "weight": 20
     },
     {
-      "name": "BenchLeaderIndex",
-      "url": "https://www.benchleader.com/",
+      "name": "BenchGecko",
+      "url": "https://benchgecko.ai/",
       "max": 100,
-      "weight": 20,
-      "fallback": true
+      "weight": 15
     },
     {
-      "name": "OpenRouterAA",
-      "url": "https://openrouter.ai/api/v1/models",
-      "max": 65,
-      "weight": 20,
-      "fallback": true
+      "name": "BenchAlignCN",
+      "url": "https://benchlm.ai/best/chinese-models",
+      "max": 100,
+      "weight": 15
     },
     {
-      "name": "LLMStats",
-      "url": "https://llm-stats.com/",
-      "max": 59.9,
-      "weight": 15,
-      "fallback": true
+      "name": "StealthMark",
+      "url": "https://stealthmodels.com/benchmarks/models/glyph-cluster/newtons-mirror",
+      "max": 100,
+      "weight": 10
     }
   ],
   "rows": [
+    [
+      "claude-opus-5.5",
+      "LiveBench2",
+      82.3
+    ],
+    [
+      "claude-opus-5.5",
+      "SuperIndex",
+      82.8
+    ],
+    [
+      "claude-opus-5.5",
+      "BenchGecko",
+      81.9
+    ],
+    [
+      "claude-opus-5.5",
+      "AAv5",
+      58
+    ],
+    [
+      "gpt-6.3-astra",
+      "AA",
+      61
+    ],
+    [
+      "gpt-6.3-astra",
+      "LiveBench2",
+      85.0
+    ],
+    [
+      "gpt-6.3-astra",
+      "SuperIndex",
+      87.0
+    ],
+    [
+      "gpt-6.3-astra",
+      "BenchGecko",
+      95.2
+    ],
     [
       "gemini-4-argon",
       "SuperCLUE",
       73.62
     ],
     [
-      "gpt-6.1-sol",
-      "SuperCLUE",
-      71.76
-    ],
-    [
-      "qwen4-max",
-      "SuperCLUE",
-      61.61
-    ],
-    [
-      "kimi-k3.1-pro",
-      "SuperCLUE",
-      61.46
-    ],
-    [
-      "hy4std",
-      "SuperCLUE",
-      61.01
-    ],
-    [
-      "deepseek-v4.1-flash-1017",
-      "SuperCLUE",
-      58.95
-    ],
-    [
-      "doubao-seed-2.1-pro",
-      "SuperCLUE",
-      42.06
-    ],
-    [
-      "minimax-m3.1-flash",
-      "SuperCLUE",
-      41.35
-    ],
-    [
-      "step-5-preview",
-      "SuperCLUE",
-      41.23
-    ],
-    [
-      "minimax-m3",
-      "SuperCLUE",
-      41.17
-    ],
-    [
-      "qwen-3.8-max",
-      "SuperCLUE-Coding",
-      1451.7
-    ],
-    [
-      "glm-5.3",
-      "SuperCLUE-Coding",
-      1307.9
-    ],
-    [
-      "mimo-v2.6-pro",
-      "SuperCLUE-Coding",
-      1281.7
-    ],
-    [
-      "glm-5.2",
-      "SuperCLUE-Coding",
-      1249.1
-    ],
-    [
-      "glm-5.3-flash",
-      "SuperCLUE-Coding",
-      1242.4
-    ],
-    [
-      "qwen3.8-flash",
-      "SuperCLUE-Coding",
-      1241.9
-    ],
-    [
-      "kimi-k3.1-pro",
-      "SuperCLUE-Coding",
-      1210.9
-    ],
-    [
-      "deepseek-v4.1-flash-1017",
-      "SuperCLUE-Coding",
-      1210.7
-    ],
-    [
-      "kimi-k2.8-preview",
-      "SuperCLUE-Coding",
-      1178.9
-    ],
-    [
-      "deepseek-v4.1-flash",
-      "SuperCLUE-Coding",
-      1156
-    ],
-    [
-      "kimi-k3",
-      "SuperCLUE-Coding",
-      1147.5
-    ],
-    [
-      "mimo-v2.6-flash",
-      "SuperCLUE-Coding",
-      1104.6
-    ],
-    [
-      "deepseek-v4-pro",
-      "SuperCLUE-Coding",
-      1101
-    ],
-    [
-      "stealth/glyph-cluster",
-      "StealthMark",
-      18.9
-    ],
-    [
-      "space-bunny",
-      "AIBENCHY",
-      7
-    ],
-    [
-      "upstage/solar-mini-4-5-free",
-      "AIBENCHY",
-      7.4
-    ],
-    [
-      "upstage/solar-mini-4-5-free",
-      "AA",
-      24
-    ],
-    [
-      "hy4.1-flash",
-      "OfficialCard",
-      74.9
-    ],
-    [
-      "recursive/flint-v1.1:free",
-      "OfficialCard",
-      76.6
-    ],
-    [
-      "~recursive/flint-latest:free",
-      "OfficialCard",
-      76.6
+      "gemini-4-argon",
+      "AAv5",
+      50
     ],
     [
       "gemini-helium",
@@ -223,19 +120,29 @@
       55
     ],
     [
+      "gemini-helium",
+      "LiveBench2",
+      80.9
+    ],
+    [
+      "gemini-helium",
+      "SuperIndex",
+      82.6
+    ],
+    [
+      "gemini-helium",
+      "BenchGecko",
+      83.5
+    ],
+    [
       "gemini-4-hydrogen",
       "AA",
       51
     ],
     [
-      "kimi-k3.2-flash",
-      "AA",
-      44
-    ],
-    [
-      "minimax-m4",
-      "AA",
-      43
+      "gemini-4-hydrogen",
+      "LiveBench2",
+      75.4
     ],
     [
       "kimi-k3.1-pro",
@@ -243,99 +150,24 @@
       43
     ],
     [
-      "deepseek-v4.1-flash-1214",
-      "AA",
-      40
-    ],
-    [
-      "qwen4-max",
-      "AA",
-      39
-    ],
-    [
-      "glm-5.4",
-      "AA",
-      37
-    ],
-    [
-      "step-5",
-      "AA",
-      37
-    ],
-    [
-      "mimo-v2.6-pro",
-      "AA",
-      27
-    ],
-    [
-      "glm-5.3-flash",
-      "AA",
-      26
-    ],
-    [
-      "deepseek-v4.1-flash-1017",
+      "kimi-k3.1-pro",
       "LiveBench2",
-      67.61
-    ],
-    [
-      "deepseek-v4.1-flash-1214",
-      "LiveBench2",
-      70.24
-    ],
-    [
-      "gemini-4-hydrogen",
-      "LiveBench2",
-      75.43
-    ],
-    [
-      "gemini-helium",
-      "LiveBench2",
-      80.92
-    ],
-    [
-      "glm-5.3-flash",
-      "LiveBench2",
-      59.42
-    ],
-    [
-      "glm-5.4",
-      "LiveBench2",
-      66.09
+      66.3
     ],
     [
       "kimi-k3.1-pro",
-      "LiveBench2",
-      66.28
+      "AAv5",
+      46
     ],
     [
-      "mimo-v2.6-pro",
-      "LiveBench2",
-      62.23
+      "kimi-k3.1-pro",
+      "SuperCLUE",
+      61.46
     ],
     [
-      "minimax-m3.1-flash",
-      "LiveBench2",
-      61.22
-    ],
-    [
-      "minimax-m4",
-      "LiveBench2",
-      69.89
-    ],
-    [
-      "qwen4-max",
-      "LiveBench2",
-      57.36
-    ],
-    [
-      "gemini-helium",
-      "BenchLeaderIndex",
-      75.3
-    ],
-    [
-      "gemini-4-hydrogen",
-      "BenchLeaderIndex",
-      75.1
+      "kimi-k3.1-pro",
+      "SuperCLUE-Coding",
+      1210.9
     ],
     [
       "kimi-k3.1-pro",
@@ -343,34 +175,24 @@
       66.6
     ],
     [
-      "qwen4-max",
-      "BenchLeaderIndex",
-      66.4
+      "kimi-k3.1-pro",
+      "BenchAlignCN",
+      70.2
     ],
     [
-      "deepseek-v4.1-flash",
-      "BenchLeaderIndex",
-      66.1
-    ],
-    [
-      "minimax-m4",
-      "BenchLeaderIndex",
-      65.1
-    ],
-    [
-      "qwen3.8-max",
-      "BenchLeaderIndex",
-      65
+      "kimi-k3.2-flash",
+      "AA",
+      44
     ],
     [
       "kimi-k3.2-flash",
       "BenchLeaderIndex",
-      64.9
+      65.0
     ],
     [
-      "deepseek-v4.1-flash-1214",
-      "BenchLeaderIndex",
-      64.7
+      "kimi-k3",
+      "SuperCLUE-Coding",
+      1147.5
     ],
     [
       "kimi-k3",
@@ -378,14 +200,74 @@
       64.6
     ],
     [
-      "glm-5.3-flash",
-      "BenchLeaderIndex",
-      64
+      "kimi-k3",
+      "BenchAlignCN",
+      65.2
     ],
     [
-      "step-5",
+      "kimi-k2.8-preview",
+      "SuperCLUE-Coding",
+      1178.9
+    ],
+    [
+      "kimi-k2.6",
+      "SuperCLUE-Coding",
+      1027.9
+    ],
+    [
+      "kimi-k2.6",
       "BenchLeaderIndex",
-      63.4
+      57.6
+    ],
+    [
+      "kimi-k2.5",
+      "SuperCLUE-Coding",
+      996.6
+    ],
+    [
+      "kimi-k2.5",
+      "BenchLeaderIndex",
+      59.0
+    ],
+    [
+      "deepseek-v4.1-flash-1214",
+      "AA",
+      40
+    ],
+    [
+      "deepseek-v4.1-flash-1214",
+      "LiveBench2",
+      70.2
+    ],
+    [
+      "deepseek-v4.1-flash-1214",
+      "BenchLeaderIndex",
+      64.6
+    ],
+    [
+      "deepseek-v4.1-flash-1214",
+      "BenchAlignCN",
+      78.8
+    ],
+    [
+      "deepseek-v4.1-flash-1017",
+      "AAv5",
+      32
+    ],
+    [
+      "deepseek-v4.1-flash-1017",
+      "LiveBench2",
+      67.6
+    ],
+    [
+      "deepseek-v4.1-flash-1017",
+      "SuperCLUE",
+      58.95
+    ],
+    [
+      "deepseek-v4.1-flash-1017",
+      "SuperCLUE-Coding",
+      1210.7
     ],
     [
       "deepseek-v4.1-flash-1017",
@@ -393,34 +275,34 @@
       63.2
     ],
     [
-      "glm-5.4",
-      "BenchLeaderIndex",
-      63
+      "deepseek-v4.1-flash-1017",
+      "BenchAlignCN",
+      70.7
     ],
     [
-      "hy4.1-flash-paid",
-      "BenchLeaderIndex",
-      62.7
-    ],
-    [
-      "glm-5.3",
-      "BenchLeaderIndex",
-      61.7
-    ],
-    [
-      "mimo-v2.6-pro",
-      "BenchLeaderIndex",
-      61.1
-    ],
-    [
-      "glm-5.2",
-      "BenchLeaderIndex",
-      61
-    ],
-    [
-      "deepseek-v4-flash",
-      "BenchLeaderIndex",
+      "deepseek-v4.1-flash-1017",
+      "BenchGecko",
       60.8
+    ],
+    [
+      "deepseek-v4.1-flash",
+      "SuperCLUE-Coding",
+      1156.0
+    ],
+    [
+      "deepseek-v4.1-flash",
+      "BenchGecko",
+      58.8
+    ],
+    [
+      "deepseek-v4-pro-0813",
+      "BenchGecko",
+      71.6
+    ],
+    [
+      "deepseek-v4-pro",
+      "SuperCLUE-Coding",
+      1101.0
     ],
     [
       "deepseek-v4-pro",
@@ -428,9 +310,254 @@
       60.7
     ],
     [
+      "deepseek-v4-flash-0731",
+      "BenchGecko",
+      68.2
+    ],
+    [
+      "deepseek-v4-flash-0731",
+      "SuperCLUE-Coding",
+      978.8
+    ],
+    [
+      "deepseek-v4-flash",
+      "SuperCLUE-Coding",
+      1040.5
+    ],
+    [
+      "deepseek-v3.1",
+      "BenchLeaderIndex",
+      53.8
+    ],
+    [
+      "glm-5.4",
+      "AA",
+      37
+    ],
+    [
+      "glm-5.4",
+      "LiveBench2",
+      66.1
+    ],
+    [
+      "glm-5.4",
+      "BenchLeaderIndex",
+      63.0
+    ],
+    [
+      "glm-5.4",
+      "BenchAlignCN",
+      65.7
+    ],
+    [
+      "glm-5.3",
+      "AAv5",
+      32
+    ],
+    [
+      "glm-5.3",
+      "SuperCLUE",
+      50.66
+    ],
+    [
+      "glm-5.3",
+      "SuperCLUE-Coding",
+      1307.9
+    ],
+    [
+      "glm-5.3",
+      "BenchLeaderIndex",
+      61.7
+    ],
+    [
+      "glm-5.3-flash",
+      "AA",
+      26
+    ],
+    [
+      "glm-5.3-flash",
+      "SuperCLUE",
+      47.18
+    ],
+    [
+      "glm-5.3-flash",
+      "SuperCLUE-Coding",
+      1242.4
+    ],
+    [
+      "glm-5.3-flash",
+      "BenchLeaderIndex",
+      64.3
+    ],
+    [
       "glm-5.3-flashx",
       "BenchLeaderIndex",
       60.1
+    ],
+    [
+      "glm-5.2",
+      "SuperCLUE-Coding",
+      1249.1
+    ],
+    [
+      "glm-5.2",
+      "BenchLeaderIndex",
+      61.0
+    ],
+    [
+      "glm-5.1",
+      "BenchLeaderIndex",
+      57.3
+    ],
+    [
+      "glm-4.7",
+      "SuperCLUE-Coding",
+      907.2
+    ],
+    [
+      "glm-4.7",
+      "BenchLeaderIndex",
+      51.3
+    ],
+    [
+      "glm-5v-turbo",
+      "BenchLeaderIndex",
+      57.3
+    ],
+    [
+      "minimax-m4",
+      "AA",
+      43
+    ],
+    [
+      "minimax-m4",
+      "LiveBench2",
+      69.9
+    ],
+    [
+      "minimax-m4",
+      "BenchLeaderIndex",
+      65.1
+    ],
+    [
+      "minimax-m4",
+      "BenchAlignCN",
+      71.2
+    ],
+    [
+      "minimax-m4-highspeed",
+      "BenchLeaderIndex",
+      65.2
+    ],
+    [
+      "minimax-m3.1-flash",
+      "SuperCLUE",
+      41.35
+    ],
+    [
+      "minimax-m3.1-flash",
+      "BenchLeaderIndex",
+      57.9
+    ],
+    [
+      "minimax-m3.1-flash",
+      "BenchAlignCN",
+      67.3
+    ],
+    [
+      "minimax-m3.1-flash",
+      "BenchGecko",
+      43.7
+    ],
+    [
+      "minimax-m3",
+      "SuperCLUE",
+      41.17
+    ],
+    [
+      "minimax-m3",
+      "SuperCLUE-Coding",
+      1039.4
+    ],
+    [
+      "minimax-m3",
+      "BenchLeaderIndex",
+      57.8
+    ],
+    [
+      "minimax-m2.7",
+      "SuperCLUE-Coding",
+      743.1
+    ],
+    [
+      "minimax-m2.7",
+      "BenchLeaderIndex",
+      55.4
+    ],
+    [
+      "qwen4-max",
+      "AA",
+      39
+    ],
+    [
+      "qwen4-max",
+      "LiveBench2",
+      69.3
+    ],
+    [
+      "qwen4-max",
+      "SuperCLUE",
+      61.61
+    ],
+    [
+      "qwen4-max",
+      "BenchLeaderIndex",
+      66.4
+    ],
+    [
+      "qwen4-max",
+      "BenchAlignCN",
+      70.5
+    ],
+    [
+      "qwen4-max",
+      "BenchGecko",
+      59.8
+    ],
+    [
+      "qwen3.8-max",
+      "SuperCLUE",
+      43.22
+    ],
+    [
+      "qwen3.8-max",
+      "SuperCLUE-Coding",
+      1451.7
+    ],
+    [
+      "qwen3.8-max",
+      "BenchLeaderIndex",
+      65.0
+    ],
+    [
+      "qwen3.8-max",
+      "BenchAlignCN",
+      65.3
+    ],
+    [
+      "qwen-3.8-max",
+      "BenchLeaderIndex",
+      64.2
+    ],
+    [
+      "qwen3.8-flash",
+      "SuperCLUE",
+      39.81
+    ],
+    [
+      "qwen3.8-flash",
+      "SuperCLUE-Coding",
+      1241.9
     ],
     [
       "qwen3.8-flash",
@@ -440,47 +567,82 @@
     [
       "qwen-3.5",
       "BenchLeaderIndex",
-      60
+      60.0
     ],
     [
-      "kimi-k2.5",
+      "step-5",
+      "AA",
+      37
+    ],
+    [
+      "step-5",
       "BenchLeaderIndex",
-      59
+      63.3
+    ],
+    [
+      "step-5",
+      "BenchAlignCN",
+      72.4
+    ],
+    [
+      "step-5-preview",
+      "SuperCLUE",
+      41.23
+    ],
+    [
+      "mimo-v2.6-pro",
+      "AA",
+      27
+    ],
+    [
+      "mimo-v2.6-pro",
+      "SuperCLUE",
+      34.57
+    ],
+    [
+      "mimo-v2.6-pro",
+      "SuperCLUE-Coding",
+      1281.7
+    ],
+    [
+      "mimo-v2.6-flash",
+      "SuperCLUE",
+      36.4
+    ],
+    [
+      "mimo-v2.6-flash",
+      "SuperCLUE-Coding",
+      1104.6
     ],
     [
       "mimo-v2.6-flash",
       "BenchLeaderIndex",
-      59
+      59.0
     ],
     [
-      "minimax-m3.1-flash",
-      "BenchLeaderIndex",
-      57.9
+      "doubao-seed-2.1-pro",
+      "SuperCLUE",
+      42.06
     ],
     [
-      "minimax-m3",
-      "BenchLeaderIndex",
-      57.8
+      "doubao-seed-2.1-pro",
+      "SuperCLUE-Coding",
+      967.4
     ],
     [
-      "kimi-k2.6",
-      "BenchLeaderIndex",
-      57.6
+      "doubao-seed-2.0-pro",
+      "SuperCLUE-Coding",
+      729.5
     ],
     [
-      "glm-5.1",
-      "BenchLeaderIndex",
-      57.3
+      "space-bunny",
+      "AA",
+      22
     ],
     [
-      "minimax-m2.7",
-      "BenchLeaderIndex",
-      55.4
-    ],
-    [
-      "deepseek-v3.1",
-      "BenchLeaderIndex",
-      53.8
+      "upstage/solar-mini-4-5-free",
+      "AA",
+      23
     ],
     [
       "upstage/solar-mini-4-5-free",
@@ -488,113 +650,239 @@
       52.5
     ],
     [
-      "glm-4.7",
-      "BenchLeaderIndex",
-      51.2
-    ],
-    [
-      "gemini-helium",
-      "OpenRouterAA",
-      55
-    ],
-    [
-      "deepseek-v4.1-flash-1214",
-      "OpenRouterAA",
-      38
-    ],
-    [
-      "qwen4-max",
-      "OpenRouterAA",
-      24
-    ],
-    [
-      "minimax-m4",
-      "OpenRouterAA",
-      43
-    ],
-    [
-      "glm-5.4",
-      "OpenRouterAA",
-      37
-    ],
-    [
-      "step-5",
-      "OpenRouterAA",
-      36
-    ],
-    [
-      "upstage/solar-mini-4-5-free",
-      "OpenRouterAA",
-      23
-    ],
-    [
-      "gemini-4-hydrogen",
-      "OpenRouterAA",
-      50
-    ],
-    [
       "hy4.1-flash-paid",
-      "OpenRouterAA",
-      32
+      "BenchLeaderIndex",
+      62.6
     ],
     [
-      "kimi-k3.1-pro",
-      "OpenRouterAA",
-      43
-    ],
-    [
-      "deepseek-v4.1-flash-1017",
-      "OpenRouterAA",
-      31
-    ],
-    [
-      "mimo-v2.6-pro",
-      "OpenRouterAA",
-      27
-    ],
-    [
-      "glm-5.3-flash",
-      "OpenRouterAA",
-      26
-    ],
-    [
-      "kimi-k3.1-pro",
-      "LLMStats",
-      52
+      "stealth/glyph-cluster",
+      "StealthMark",
+      18.9
     ]
   ],
   "aiNotes": [
     {
-      "model": "deepseek-v4-flash-0731",
-      "equivalentScore": 65,
+      "model": "hy4std",
+      "equivalentScore": 63,
       "weight": 20,
       "sources": [
-        "https://benchgecko.ai/model/deepseek-v4-flash-0731",
-        "https://superindex.app/models/deepseek/deepseek-v4-flash-0731",
-        "http://morphllm.com/deepseek-v4-flash"
+        "https://superclueai.com/generalpage",
+        "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
+        "https://benchlm.ai/best/chinese-models"
       ],
-      "reason": "三源交叉：BenchGecko 68.2(#30/197)、SuperIndex 62.7(#69/201)、ECI 154.3(#64/135)；AA Intelligence Index 34，比同系 V4.1 Flash 39 低 5 点，而 V4.1 Flash 在锚点表约 74，故折算保守取 65。"
+      "reason": "官方 WorkBuddy 模型文档中 Hy4 为内置旗舰，与网关 hy4std 对应；SuperCLUE 通用榜 Hy4=61.01（与 Qwen4-Max 61.61、Kimi-K3.1-Pro 61.46 同档），BenchAlignCN Hy4=68.4，BenchLeader Hy4=62.6，三源折算等效 63。"
     },
     {
-      "model": "glm-5v-turbo",
-      "equivalentScore": 58,
+      "model": "hy4.1-flash",
+      "equivalentScore": 56,
       "weight": 15,
       "sources": [
-        "https://lmspeed.net/model/glm-5v-turbo",
-        "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo",
-        "https://www.zhipuai.cn/en/research/156"
+        "https://benchgecko.ai/model/hy4-1-flash",
+        "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
+        "https://artificialanalysis.ai/embed/llm-leaderboard"
       ],
-      "reason": "LMSpeed Overall 65.0(#80/193) 与 AA Intelligence Index 23.5(#76/142) 尺度不同但名次接近；官方模型卡显示视觉编程领先、纯文本 CC-Backend 22.8 接近 Claude Opus 4.6 的 26.9，综合折算取 58，编程类证据强。"
+      "reason": "BenchGecko 显示 Hy4.1 flash 2026-12-24 新发布、暂无公开评测分；官方定位为日常高频轻量主力，定价 $0.035/$0.1405 低于前代 Hy4 Flash（AA 22）而 Hy4 标准版为 32/SuperCLUE 61.01，保守折算等效 56，不按名字猜分。"
     },
     {
-      "model": "doubao-seed-2.1-turbo",
+      "model": "deepseek-v4-pro-0813",
+      "equivalentScore": 62,
+      "weight": 20,
+      "sources": [
+        "https://benchgecko.ai/model/deepseek-v4-pro-0813",
+        "https://themodelindex.org/models/deepseek-v4-pro-2026-08"
+      ],
+      "reason": "BenchGecko 71.6（#21/197，LiveBench Overall 77.4、GPQA 91.7、ARC-AGI-2 61.3）、TheModelIndex 162（GPT-4=100，#53/229）、Epoch Capabilities Index 155.7；比 DeepSeek-V4.1-Flash-1214（锚点 72）略低但同档，折算等效 62。"
+    },
+    {
+      "model": "doubao-seed-2.2-turbo",
+      "equivalentScore": 54,
+      "weight": 15,
+      "sources": [
+        "https://ark.volcengine.com/region:cn-beijing/model/detail?Id=doubao-seed-2-2-turbo",
+        "https://evolink.ai/zh/blog/coze-2-2-turbo-vs-doubao-seed-2-2-turbo"
+      ],
+      "reason": "火山方舟官方 261215 模型卡：Seed-2.2-turbo 全模态 Agent/办公交付升级，1M 上下文、3/15 元每百万 token；EvoLink 同价对比指出其偏办公与投研而非企业编程。较 Doubao-Seed-2.1-Pro（SuperCLUE 42.06、Coding 967.4）为新一代，折算等效 54。"
+    },
+    {
+      "model": "doubao-seed-code",
+      "equivalentScore": 58,
+      "weight": 20,
+      "sources": [
+        "https://www.volcengine.com/article/4306423",
+        "https://www.swebench.com/"
+      ],
+      "reason": "SWE-bench Verified 78.80%（Agent=TRAE，2025-09-28，当时第 3，仅低于 Claude 4.5 Opus 79.20%）；但属 Agent 提交视图而非统一 bash-only harness，且版本对应未核实，编程类证据强，折算等效 58（归并时编程标签由人工依据注明）。"
+    },
+    {
+      "model": "doubao-seed-2.0-code",
+      "equivalentScore": 50,
+      "weight": 15,
+      "sources": [
+        "https://benchmarklist.com/models/bytedance-seed-seed-2.0-code"
+      ],
+      "reason": "BenchmarkList 4 项评测：ClawProBench 62.36（#7/48，67th pct）、SecCodeBench 59.4%（67th pct）、ObviousBench pass³ 97.9%（78th pct，仅落后榜首 2.1pp）、Workspace-Bench 42.3%（#14/16，落后 Fable 5 26.4pp）；编码可靠性强但复杂工作空间弱，折算等效 50。"
+    },
+    {
+      "model": "doubao-2.0-mini",
+      "equivalentScore": 40,
+      "weight": 12,
+      "sources": [
+        "https://seed.bytedance.com/en/seed2",
+        "https://research.doubao.com/zh/seed2"
+      ],
+      "reason": "官方 Seed2.0 Mini(0215) 定位高吞吐/高并发轻量档；同表 GPT-5.4 Mini 在 GPQA 88.0、BeyondAIME 80.0，Seed2.0 Mini 未在这些推理项列出且主打部署密度，保守折算等效 40。"
+    },
+    {
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "equivalentScore": 45,
+      "weight": 15,
+      "sources": [
+        "https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Omni-report.pdf"
+      ],
+      "reason": "NVIDIA 官方技术报告（30B-A3B 全模态）：MMLU-Pro 77.3、GPQA 72.2、LiveCodeBench 63.2、AIME25 82.1、SciCode 32.0、IFBench 74.2；略低于同尺寸 Qwen3-Omni 的 MMLU-Pro 61.6 之上但在前沿模型中属中小尺寸档，折算等效 45。"
+    },
+    {
+      "model": "ultimate",
       "equivalentScore": 66,
       "weight": 15,
       "sources": [
-        "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf",
-        "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-2-1-turbo"
+        "https://docs.qoder.com/zh/qoder/model-selector"
       ],
-      "reason": "官方模型卡横向对比：Workspace Bench 54.7 接近 Claude-4.7-Opus 55.1，MCP-Atlas 80.3 高于其 79.1，Toolathlon 49.1 低于 GPT-5.5 的 55.6，OSWorld 76.4；同档略低，折算取 66。"
+      "reason": "Qoder 官方模型选择器：Ultimate 为专家级深度推理档（~2.0×），面向复杂系统设计与高难度分析，高于 Auto(~0.3×) 与 Efficient(0.1×)；按档位定位折算保守等效 66。"
+    },
+    {
+      "model": "performance",
+      "equivalentScore": 60,
+      "weight": 12,
+      "sources": [
+        "https://help.aliyun.com/zh/lingma/qodercli-cn/user-guide/model",
+        "http://docs.qoder.com/release-notes/model-retirement-notice"
+      ],
+      "reason": "Qoder 旧 Performance 档（~1.1×，最优可用模型/高级推理，2026-10-20 客户端下线）介于 Ultimate 与 Auto 之间，官方描述可追溯，折算等效 60。"
+    },
+    {
+      "model": "auto",
+      "equivalentScore": 55,
+      "weight": 12,
+      "sources": [
+        "https://docs.qoder.com/zh/qoder/model-selector"
+      ],
+      "reason": "Qoder 官方 Auto（智能路由，~0.3×）：按任务自适应调度平衡性能与成本，适配大部分日常工作；保守取中档等效 55。"
+    },
+    {
+      "model": "efficient",
+      "equivalentScore": 44,
+      "weight": 12,
+      "sources": [
+        "https://docs.qoder.com/zh/qoder/model-selector"
+      ],
+      "reason": "Qoder 官方 Efficient（经济档，0.1×）：标准推理能力、基础代码生成与单元测试，为低倍率档；折算保守等效 44。"
+    },
+    {
+      "model": "deep-model",
+      "equivalentScore": 65,
+      "weight": 12,
+      "sources": [
+        "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+      ],
+      "reason": "WorkBuddy 官方极致模式：复杂跨模块重构、多步骤推理与反复验证场景，消耗最高、结果更稳；按官方三档定位折算等效 65。"
+    },
+    {
+      "model": "balanced-model",
+      "equivalentScore": 54,
+      "weight": 12,
+      "sources": [
+        "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+      ],
+      "reason": "WorkBuddy 官方均衡模式：写文档、分析数据、多文件代码改动，效果与速度兼顾，为默认推荐档；折算等效 54。"
+    },
+    {
+      "model": "fast-model",
+      "equivalentScore": 42,
+      "weight": 12,
+      "sources": [
+        "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+      ],
+      "reason": "WorkBuddy 官方快速模式：日常问答、格式转换、小段代码修改，响应最快消耗最低；折算等效 42。"
+    },
+    {
+      "model": "qmodel",
+      "equivalentScore": 50,
+      "weight": 12,
+      "sources": [
+        "https://cnb.cool/umiaoi/qoder-api/-/blob/5af60dcb7d7cb902430619250d40b3cab9f4cb0b/src/core/models.ts",
+        "http://docs.qoder.com/release-notes/model-retirement-notice"
+      ],
+      "reason": "Qoder 官方模型目录镜像确认 qmodel=Qwen3.7 Plus（已于 2026-10-22 下线），同系 Qwen3.7-Max 在 SuperCLUE-Coding 1087.7、Qwen3.8-Max 1451.7/BenchLeader 65.0；Plus 为同代较低档，折算等效 50。"
+    },
+    {
+      "model": "kimi-k3-1",
+      "equivalentScore": 62,
+      "weight": 12,
+      "sources": [
+        "https://www.kimi.ai/blog/kimi-k3-1-pro",
+        "https://www.kimi.ai/zh-hant/help/kimi-api/api-model-selection"
+      ],
+      "reason": "Kimi 官方 K3.1 系列发布公告与 API 模型选择页：K3.1 系列首个模型为 K3.1 Pro，3T 级旗舰，Terminal-Bench 4.0 65.7%（高于 GPT-6 Astra 58.2%、近 Claude Opus 5.5 66.4%），K3.1 Pro 在 AA 43/LiveBench2 66.3/SuperCLUE 61.46/BenchLeader 66.6；路由 kimi-k3-1 按同系列实体保守折算等效 62。"
+    },
+    {
+      "model": "recursive/flint-v1.1:free",
+      "equivalentScore": 62,
+      "weight": 20,
+      "sources": [
+        "https://docs.recursive.com/models/benchmarks",
+        "https://docs.recursive.com/models/flint"
+      ],
+      "reason": "官方 Flint 1.1 模型卡：SWE-bench Pro v2 91.5%、SWE-bench Verified 76.6%、Terminal-Bench 2.1 64.5%、filtered MCP-Atlas 66.8%、WideSearch 66.6、IFEval 96.2%，跨 harness 工具调用 91–93.5%；39.8B MoE/2.5B 激活，编程与工具能力同档偏强，折算等效 62。"
+    },
+    {
+      "model": "~recursive/flint-latest:free",
+      "equivalentScore": 62,
+      "weight": 20,
+      "sources": [
+        "https://docs.recursive.com/models/benchmarks",
+        "https://docs.recursive.com/models/flint"
+      ],
+      "reason": "官方 Flint 页说明 hosted 别名可指向早期版本，但最新正式发布为 Flint 1.1；复用同一实体分数，折算等效 62。"
+    },
+    {
+      "model": "doubao-seed-2.1-turbo",
+      "equivalentScore": 58,
+      "weight": 20,
+      "sources": [
+        "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf",
+        "https://research.doubao.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity"
+      ],
+      "reason": "官方 Seed2.1 模型卡横向对比：Workspace Bench 54.7（接近 Claude-4.7-Opus 55.1）、MCP-Atlas 80.3（高于 Claude-4.7-Opus 79.1）、OSWorld 76.4、Terminal-Bench 2.1 67.6，综合与办公/Agent 能力接近同代旗舰，折算等效 58。"
+    },
+    {
+      "model": "hy4flash",
+      "equivalentScore": 48,
+      "weight": 15,
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/Hy4-flash/blob/main/README_CN.md",
+        "https://artificialanalysis.ai/embed/llm-leaderboard"
+      ],
+      "reason": "官方 Hy4 flash README：224B 总参/12B 激活，WorkIndex 42.1 高于 Hy4 preview 39.7、PPTGenBench 54.2 低于 Hy4 61.5 与 DeepSeek-V4.1-Flash-1017 64.4；AA 榜 Tencent Hy4 Flash 22、Tencent Hy4 32，折算等效 48。"
+    },
+    {
+      "model": "hy4flash-free",
+      "equivalentScore": 48,
+      "weight": 15,
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/Hy4-flash/blob/main/README_CN.md",
+        "https://baike.baidu.com/item/%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83Hy4%20flash/69542037"
+      ],
+      "reason": "WorkBuddy 与混元联合公告 Hy4 flash 限免至 2026-12-31，此路由为 Hy4 flash 的免费通道，复用同一实体能力证据，折算等效 48。"
+    },
+    {
+      "model": "hy4flashdev-exp2",
+      "equivalentScore": 45,
+      "weight": 12,
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/Hy4-flash/blob/main/README_CN.md"
+      ],
+      "reason": "Hy4 flash 系列实验/开发分支，官方仅公开 Hy4 flash 与 Hy4 flash-FP8 模型卡及 WorkIndex 42.1 等成绩；实验分支无独立评测，按同系保守下浮折算等效 45。"
     }
   ]
 }
